@@ -36,11 +36,13 @@ La boutique générale de la Ville Forte ne permet pas d'acheter d'équipement a
 
 <summary><span data-gb-custom-inline data-tag="emoji" data-code="2692">⚒️</span> Le forgeron</summary>
 
-Le forgeron :hammer\_pick: peut améliorer vos équipements en échange de matériaux, et retirer leurs enchantements, moyennant le coût de l'ouvrage. Ceci permet d'augmenter les statistiques de combat de votre inventaire. Un équipement rare sera plus coûteux à modifier.&#x20;
+Le forgeron :hammer\_pick: peut améliorer vos équipements en échange de matériaux moyennant le coût de l'ouvrage. Ceci permet d'augmenter les statistiques de combat de votre inventaire. Un équipement rare sera plus coûteux à modifier.&#x20;
 
 Les forgerons :hammer\_pick: peuvent améliorer une arme :crossed\_swords: ou un bouclier :shield: jusqu'au niveau 4.&#x20;
 
 S'il vous manque des matériaux, le forgeron peut vous les vendre, avec un prix augmentant pour chaque ressource ajoutée.&#x20;
+
+Il peut également, pour un prix, transférer un enchantement d'un équipement vers un autre de même catégorie.
 
 {% hint style="info" %}
 Il n'est pas présent au Village Coco, et le forgeron royal du Château du Roi n'améliore que des équipements de niveau 4 au niveau 5.
@@ -141,7 +143,7 @@ Localisée à Claire de ville, la Bourse permet d'acheter une spéculation des f
 
 <summary><span data-gb-custom-inline data-tag="emoji" data-code="267b">♻️</span> Le Ferrailleur</summary>
 
-Installé à la Ville Forte, Grim le Brise-Fer démonte les équipements, ce qui permet au joueur de vendre un item contre 60% de son prix :moneybag: et quelques matériaux, selon son niveau.&#x20;
+Installé à la Ville Forte, Gorim le Brise-Fer démonte les équipements, ce qui permet au joueur de vendre un item contre 60% de son prix :moneybag: et quelques matériaux, selon son niveau.&#x20;
 
 Démonter un équipement donne une partie des matériaux nécessaires pour son amélioration au niveau 1. Ensuite est rajouté une part des matériaux utilisés pour chaque niveau amélioré.
 
@@ -182,6 +184,8 @@ Seuls les aventuriers avec une classe du palier 5 (niveau 80 et plus) apparaisse
 L'enchanteur se déplace quotidiennement, allant de ville en ville et proposant chaque jour un enchantement différent, qu'il peut appliquer sur les armes ou les boucliers, en échange d'argent :moneybag: et de gemmes :gem: (voir [materiaux-et-enchantements.md](../notions-avancees/materiaux-et-enchantements.md "mention")).
 
 Il prévient aussi de sa destination du lendemain ainsi que la rune qu'il proposera.
+
+Il retire gratuitement l'enchantement des armes et armures, qu'elles soient équipées ou dans la réserve.
 
 {% hint style="info" %}
 Les mages mystiques :mage: ont une réduction de 20% !

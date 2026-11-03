@@ -111,7 +111,7 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 
 | Nom de l'attaque                      | Description                                                                                                                                                                     | Consommation en souffle |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| :test\_tube: Attaque empoisonnée      | <p>Niveau 40+ uniquement. </p><p>Voir la page des <a href="../notions-principale/combats.md#detail-des-differentes-attaques">combats</a></p>                                    | 3                       |
+| :test\_tube: Jet de poison            | <p>Niveau 40+ uniquement. </p><p>Empoisonne son adversaire</p>                                                                                                                  | 3                       |
 | :spider\_web: Attaque jet de toile    | Envoie un jet de toile qui blesse et ralentit l'adversaire.                                                                                                                     | 8                       |
 | :face\_in\_clouds: Discrétion         | Se cache afin de doubler les dégâts de la prochaine attaque.                                                                                                                    | 6                       |
 | :crossed\_swords: Attaque simple      | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                                                    | 2                       |
@@ -125,13 +125,13 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 
 **Attaques**:
 
-| Nom de l'attaque                             | Description                                                                                                                                  | Consommation en souffle |
-| -------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| :crossed\_swords: Attaque simple             | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                 | 2                       |
-| :shield: Attaque bouclier                    | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                 | 6                       |
-| :bed: Repos                                  | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                 | 0                       |
-| :smiling\_imp: Attaque maudite               | <p>Niveau 50+ uniquement. </p><p>Voir la page des <a href="../notions-principale/combats.md#detail-des-differentes-attaques">combats</a></p> | 6                       |
-| :people\_holding\_hands: Invocation d'alliés | Niveau 65+ uniquement. Appelle des alliés qui s'acharneront sur l'adversaire pour le reste du combat. Utilisable une seule fois.             | 5                       |
+| Nom de l'attaque                             | Description                                                                                                                      | Consommation en souffle |
+| -------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
+| :bone:Frappe osseuse                         | Une attaque au dégâts modérés                                                                                                    | 2                       |
+| :bone:Cuirasse osseuse                       | Peut affaiblir son adversaire en plus de ses dégâts.                                                                             | 6                       |
+| :bed: Repos                                  | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                     | 0                       |
+| :smiling\_imp: Sortilège mortel              | <p>Niveau 50+ uniquement. </p><p>Maudit son adversaire</p>                                                                       | 6                       |
+| :people\_holding\_hands: Invocation d'alliés | Niveau 65+ uniquement. Appelle des alliés qui s'acharneront sur l'adversaire pour le reste du combat. Utilisable une seule fois. | 5                       |
 
 ### Chemin escarpé
 
@@ -141,13 +141,13 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 
 **Attaques**:
 
-| Nom de l'attaque             | Description                                                                                                                           | Consommation en souffle |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| :rock: Attaque rocheuse      | Lance des rochers sur l'adversaire. Peut l'étourdir.                                                                                  | 6                       |
-| :foot: Attaque impact        | Le lanceur se jette sur l'adversaire, lui réduisant sa vitesse.                                                                       | 6                       |
-| :bricks: Peau de roche       | Recouvre sa peau de roches, augmentant sa défense considérablement si cette attaque est lancée plusieurs fois d'affilée.              | 3                       |
-| :mountain: Bouclier de roche | Crée un bouclier avec des rochers, amortissant la moitié des dégâts de la prochaine attaque de l'adversaire.                          | 2                       |
-| :headstone: Pétrification    | Niveau 50+ uniquement. Transforme l'adversaire en pierre et l'empêche d'attaquer pendant quelques tours, mais en doublant sa défense. | 8                       |
+| Nom de l'attaque             | Description                                                                                                                    | Consommation en souffle |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------- |
+| :rock: Attaque rocheuse      | Lance des rochers sur l'adversaire. Peut l'étourdir.                                                                           | 6                       |
+| :foot: Attaque impact        | Le lanceur se jette sur l'adversaire, lui réduisant sa vitesse.                                                                | 6                       |
+| :bricks: Peau de roche       | Recouvre sa peau de roches, augmentant sa défense considérablement si cette attaque est lancée plusieurs fois d'affilée.       | 3                       |
+| :mountain: Bouclier de roche | Crée un bouclier avec des rochers, amortissant la moitié des dégâts de la prochaine attaque de l'adversaire.                   | 2                       |
+| :headstone: Pétrification    | Niveau 50+ uniquement. Transforme l'adversaire en pierre et l'empêche d'attaquer pendant un tour, mais en doublant sa défense. | 8                       |
 
 ### Volcan grondant
 
@@ -161,7 +161,7 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
 | :volcano: Éruption         | Fait entrer en éruption le volcan grondant. La précision diminue avec la vitesse adverse.                                                                                                     | 7                       |
 | :foot: Attaque impact      | Le lanceur se jette sur l'adversaire, lui réduisant sa vitesse.                                                                                                                               | 6                       |
-| :fire:Attaque feu          | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                                                                  | 8                       |
+| :fire:Boule de feu         | Une puissante boule de feu qui peut brûler son adversaire                                                                                                                                     | 8                       |
 | :bathtub: Bain de magma    | Fonctionne comme Repos (voir page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)). Le lanceur se baigne dans du magma, régénérant une partie de son énergie. | 2                       |
 | :hotsprings: Vague de lave | Niveau 50+ uniquement. Le lanceur surfe sur une vague de lave se dirigeant droit sur l'adversaire, infligeant des dégâts importants et le brûlant au passage.                                 | 15                      |
 
@@ -189,13 +189,13 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 
 > Un être né des cristaux de la caverne. Il n'hésitera pas à utiliser ses pouvoirs élémentaires pour vous faire valser à l'autre bout du chemin.
 
-| Nom de l'attaque                | Description                                                                                                                           | Consommation en souffle |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| 🪦 Pétrification                | Niveau 50+ uniquement. Transforme l'adversaire en pierre et l'empêche d'attaquer pendant quelques tours, mais en doublant sa défense. | 8                       |
-| 🪡Attaque perçante              | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                          | 5                       |
-| ⛰️ Bouclier de roche            | Crée un bouclier avec des rochers, amortissant la moitié des dégâts de la prochaine attaque de l'adversaire.                          | 2                       |
-| :sunny:Attaque rayon de lumière | Un rayon de lumière si puissant qu'il peut vous brûler ou vous aveugler.                                                              | 7                       |
-| 🔮Attaque éclat de cristal      | Niveau 90+. Une attaque qui inflige plus de dégâts aux adversaires lents.                                                             | 3                       |
+| Nom de l'attaque                 | Description                                                                                                                    | Consommation en souffle |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------- |
+| 🪦 Pétrification                 | Niveau 50+ uniquement. Transforme l'adversaire en pierre et l'empêche d'attaquer pendant un tour, mais en doublant sa défense. | 8                       |
+| :crystal\_ball:Éclat élémentaire | Peut réduire la défense de son adversaire                                                                                      | 5                       |
+| ⛰️ Bouclier de roche             | Crée un bouclier avec des rochers, amortissant la moitié des dégâts de la prochaine attaque de l'adversaire.                   | 2                       |
+| :sunny:Attaque rayon de lumière  | Un rayon de lumière si puissant qu'il peut vous brûler ou vous aveugler.                                                       | 7                       |
+| 🔮Attaque éclat de cristal       | Niveau 90+. Une attaque qui inflige plus de dégâts aux adversaires lents.                                                      | 3                       |
 
 ### Lac souterrain
 
@@ -234,7 +234,7 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 | Nom de l'attaque                      | Description                                                                                                                                                       | Consommation de souffle |
 | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
 | :pray:Attaque divine                  | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                                      | 9                       |
-| :axe:Attaque puissante                | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                                      | 6                       |
+| :axe:Attaque tranchante               | Peut réduire la vitesse de son adversaire                                                                                                                         | 6                       |
 | :bed:Repos                            | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                                      | 0                       |
 | :sunny:Attaque rayon radieux explosif | Charge son attaque pendant 2 tours et inflige de gros dégâts au troisième tour pouvant brûler ou aveugler.                                                        | 8                       |
 | :hammer:Attaque marteau sismique      | Niveau 50+. Le lanceur frappe le sol avec une force titanesque, infligeant de lourds dégâts.Il est possible d'esquiver les séismes à l'aide d'un familier volant. | 9                       |

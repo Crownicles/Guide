@@ -25,7 +25,7 @@ Vous trouverez plus d'informations sur les statistiques dans le guide consacré 
 
 #### Les combats de joueurs
 
-Un combat peut être lancé avec la commande `/combat`. Vous affronterez une IA avec la classe et les statistiques d'un joueur aléatoire (à condition que sa gloire de défense soit au maximum 450 points au-dessus ou en dessous de votre gloire d'attaque et que vous l'avez affronté moins de 3 fois depuis le début de la saison). Le gagnant remporte de la gloire :sparkles: ,le perdant en perd et l'énergie perdue est consommée.
+Un combat classé peut être lancé avec la commande `/combat`. Vous affronterez une IA avec la classe et les statistiques d'un joueur aléatoire (à condition que sa gloire de défense soit au maximum 450 points au-dessus ou en dessous de votre gloire d'attaque et que vous l'avez affronté moins de 3 fois depuis le début de la saison). Si plus aucun joueur n'est disponible, vous affronterez un garde du Roi. L'énergie perdue est consommée et dans le cas d'un combat contre un joueur le gagnant remporte de la gloire :sparkles:, le perdant en perd.&#x20;
 
 {% hint style="info" %}
 Il n'est possible de lancer une combat que si vous possédez 80% ou plus d'énergie.
@@ -42,6 +42,12 @@ Votre gloire est divisée en 2 parties dont la somme forme la gloire affichée s
 {% hint style="info" %}
 A la fin de chaque combat, vous obtenez, en plus de la gloire, de l'argent (dépendant du résultat du combat et, en cas de victoire, de votre [ligue](ligues.md)) et des points (dans la limite de 3750 pièces et 105 points par jour).&#x20;
 {% endhint %}
+
+{% hint style="info" %}
+Le niveau des gardes du roi s'adapte à votre progression : il augmente lorsque vous les battez et diminue après une défaite. Leur classe, leur équipement (avec améliorations et enchantements) et leur familier dépendent de leur niveau.
+{% endhint %}
+
+Un combat amical peut être lancé avec la commande `/combatamical` . Vous affronterez l'IA du joueur de votre choix avec l'argument `utilisateur` ou `classement` . L'option `tournoi` plafonne le niveau des combattants à 50 ou 100. Ce combat n'a aucun enjeu.
 
 #### Les combats de monstres
 
