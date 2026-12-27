@@ -6,6 +6,10 @@ The `/top score` command (not to be confused with `/top glory`) can be used to s
 
 <picture><source srcset="../.gitbook/assets/top_dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/top_light.png" alt="An example of the /top score command, showcasing the top 15 as of this screenshot&#x27;s upload"></picture>
 
+{% hint style="info" %}
+The arrows let you easily browse the pages of the leaderboard.
+{% endhint %}
+
 ### `/top score` options
 
 #### Display a specific page of the leaderboard
@@ -20,17 +24,17 @@ In the example above you don't need to write <>. For example, typing `/top score
 
 Two periods are available for this command: "All time" (the default option when you don't specify the `duration` option), and "This week". The `duration` option will specify the period on which the leaderboard should be displayed.
 
-For example: `/top score duration:🕥 This week.` will show the leaderboard taking account on the points gathered during the week it was launched.
+For example: `/top score duration:🕤 This week.` will show the leaderboard taking account on the points gathered during the week it was launched.
 
 {% hint style="success" %}
 The available values are automatically proposed by Discord, thus there's no possible syntax error as you don't need to write the command entirely by hand!
 {% endhint %}
 
-The weekly leaderboard is reset every sunday. The winner of that leaderboard will receive the following badge:
+The weekly leaderboard is reset every week, in the night from Sunday to Monday. Only the winner of the weekly leaderboard receives a badge:
 
-🎗️ `Player that has won a weekly leaderboard`
+🎗️ `Person who dominated a weekly ranking`.
 
-More informations about badges can be viewed here:
+More information about badges can be found on the dedicated page.
 
 {% content-ref url="badges.md" %}
 [badges.md](badges.md)

@@ -2,48 +2,48 @@
 description: >-
   Some pieces of advice for the newbies, and a quick presentation about main
   commands.
-tags:
-  - missing-things-from-fr
 ---
 
 # Learn the basics
 
 ### What is the gameplay about ?
 
-It's a real-time role-playing game, which means you won't have to loop commands but you'll have to monitor your character's progress regularly.
+It's a real-time role-playing game, which means you won't have to repeat commands in a loop, but you'll have to monitor your character's progress regularly.
 
-### Advices for a quick start
+### Advice for a quick start
 
 #### Report regularly
 
-When a player requests a report, he collects the points won by the character he controls to which is added a small bonus. After a while, the character stops collecting points, so make sure to make the deferral command regularly. However, you have to wait at least 10 min between reports to give the character some time to wait for new unexpected events. There are many other information about the technicalities of [`/report`](../notions-principale/report.md) in the dedicated wiki page
+When a player requests a report, they collect the points earned by their character, plus a small bonus. However, after a while the character stops collecting points, so make sure to use the report command regularly. You will find more information about the [`/report`](../notions-principale/report.md) command on its dedicated page.
 
 ### Lexicon
 
-During your game and if you choose to take part in the community and talk about the bot, you will bump into some vocabulary used to describe specific elements of the game. Here's a list of the main ones:
+While playing, and if you choose to take part in the community and talk about the bot, you will come across the vocabulary used to describe specific elements of the game. Here is a list of the main ones:
 
-:exclamation: **Event**: An event may happen when the player executes the `/report` command. If an event occurs, the player will have to choose between different options
+:exclamation: **Event:** An event may happen when the player uses the `/report` command. If it does, the player has to make a choice using the buttons below the message.
 
-:question: **Mini event**: Between 2 events, the player can obtain small events. There is one circa every 9 minutes and 45 seconds and they don't need much interaction (aside typing `/report`)
+:question: **Mini event:** Between two events, the player can get mini events. There is one about every 9 minutes and 45 seconds. They need very little interaction (apart from the `/report` command).
 
-:moneybag: **Money**: Money is the currency of the game. (yes the name is original) It is possible to use it by executing the `/shop`command. Having money will also allow you to create your guild with the `/guildcreate` command. It is also possible to lose some of it in some events or mini events. Money can be earned in events, mini events, with a daily item or in the guild's rewards.
+:moneybag: **Money:** Money is the currency of the game (yes, the name is original). You can spend it in the various shops in the cities. Having money also allows you to create your guild with the `/guildcreate` command. You can also lose money in some events or mini events. Money can be earned in events, in mini events, with a daily reward object, in the end-of-season fight rewards, at the end of a fight or in the guild rewards.
 
-:star: **Experience**: The experience earned during your journey through the events will make you level-up. The higher your level is, the higher your stats will get and more possibilities will open to you : At level 4, you may buy your first class. At level 8, the fights will unlock and at level 10 the doors of the guilds will open to you.
+:star: **Experience:** The experience earned during your adventure makes you level up. As you level up, your statistics increase and more possibilities open up to you. At level 4, you can choose your first class; at level 8, you unlock fights; and at level 10, you can create or join a guild.
 
-:nauseated\_face:**State alteration**: A state alteration can occur if something bad happens to your character during a report. State alterations prevent the character from collecting points and disable certain aspects of the game for a period of time.
+:nauseated\_face: **State alteration:** A state alteration can occur if something bad happens to your character during a report. State alterations prevent the character from collecting points and disable some aspects of the game for a while.
 
-:briefcase: **Equipment**: Equipment can be discovered by your character during your adventure. They will be stored automatically in your inventory.
+:briefcase: **Equipment:** Your character can discover equipment during your adventure. It is stored automatically in your inventory.
 
-There are four types of equipment:
+There are 5 types of equipment:
 
-:dagger: **Weapon**: A weapon is a piece of equipment that increases the attack during fight. Weapons are automatically equipped.
+:dagger: **Weapon:** A weapon is a piece of equipment that increases your attack during fights. Weapons are equipped automatically if you don't already have one equipped.
 
-:shield:**Armor**: Armor is a piece of equipment that increases defense during fight. The armor is automatically equipped.
+:shield: **Armor:** Armor is a piece of equipment that increases your defense during fights. Armor is equipped automatically if you don't already have one equipped.
 
-:tropical\_drink: **Potion:** (well there is no emoji potion then...) A potion is a piece of equipment that can have various effects. Some potions can be drunk by the player using the command `/drink`, while other potions cannot be drunk and are used automatically during a fight.
+<img src="../.gitbook/assets/Potion2.png" alt="" data-size="line"> **Potion:** A potion is a piece of equipment that can have various effects. Some potions can be drunk by the player with the `/drink` command, while others cannot be drunk and are used automatically during a fight.
 
 {% hint style="warning" %}
-Potions are the only pieces of equipment that cannot be sold using `/sell`. Instead, they'll be thrown away.
+Potions are the only pieces of equipment that cannot be sold for money. You can still get rid of them, but you won't get anything in return.
 {% endhint %}
 
-:key2: **Objects**: Items can have various effects, whether in combat or during adventures. The player’s inventory consists of a reserve and an active item. By default, items are placed in the reserve (if the player has one), which can hold one to three items. To use an item’s ability, you must place it in the ‘active item’ slot of the inventory using the `/equip` command. There are two categories of items: combat and daily rewards. Combat items provide additional stats, and reward items can be used every 22 hours using the `/dailybonus` command.
+:key2: **Objects:** Objects can have various effects, in fights or during the adventure. The player's inventory has a reserve and an active object. If you already have an active object, new ones are placed in the reserve (if you have one), which can hold one to three objects, plus one more with a sufficiently upgraded house. To use the power of an object, you have to place it in the "active object" slot of your inventory with the `/equip` command. There are 2 categories of objects: fight and daily reward. Fight objects give extra statistics, and daily reward objects can be used every 22 hours with the `/dailybonus` command.
+
+**Artifacts:** Artifacts can have various effects that will influence your adventure. Artifacts are equipped automatically.

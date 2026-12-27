@@ -1,51 +1,82 @@
----
-tags:
-  - lightly-outdated
----
-
 # Missions
 
-Missions are goals that players have to realize to earn experience and gems. To check your ongoing missions, use the `/missions` command.
+Missions are goals to complete in order to earn experience and gems. To check your ongoing missions, use the `/missions` command.
 
 {% hint style="info" %}
-You can also check out another player's missions by adding the `user` or `rank` parameters from the aforementioned command. For example, `/missions rank:777` will display missions from the user who's ranked 777th.
+You can also check out another player's missions. Use the `user` or `rank` options of the `/missions` command to target another player. For example, `/missions rank:777` will display the missions of the player ranked 777th.
 {% endhint %}
 
 ### Mission categories
 
-&#x20;There are 3 types of missions:
+There are three types of missions:
 
-* Campaign missions: they don't change and are preset : there are 129 of them and their difficulty is evolving with the player.
-* Daily missions: as their name implies, they change every day and make the player earn rewards in a different way than campaign missions.
-* Secondary missions are another possibility to earn rewards, they can be found occasionally in specific small events.
+* Campaign missions :book:: they don't change and are predefined. There are 149 of them, and their difficulty evolves with the player.
+* Daily missions :calendar:: as their name implies, they change every day and let players earn rewards in a different way than campaign missions.
+* Secondary missions :scroll: are another way to earn rewards. They can occasionally be found in [small events](../notions-avancees/small-events-on-the-main-continent.md#find-a-quest).
 
-<figure><picture><source srcset="../.gitbook/assets/missions_dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/missions_light.png" alt=""></picture><figcaption><p>For example, here's a list of what missions you could have.</p></figcaption></figure>
+{% hint style="success" %}
+Finishing the campaign rewards you with a mythical [pet](pets.md): the fairy.
+{% endhint %}
 
-Secondary missions can be found on small events that look like this:
+<figure><picture><source srcset="../.gitbook/assets/missions_dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/missions_light.png" alt="A player's missions, shown with the /missions command"></picture><figcaption><p>What the /missions command looks like (the campaign has grown to 149 missions since this screenshot)</p></figcaption></figure>
 
-<figure><picture><source srcset="../.gitbook/assets/SE_findmission_dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/image (56).png" alt=""></picture><figcaption><p>Something like this. At least, check if it begins with <span data-gb-custom-inline data-tag="emoji" data-code="1f4dc">📜</span>to see if you received one.</p></figcaption></figure>
+Secondary missions are given by a specific small event that looks like this:
 
-### The missions shop
+<figure><picture><source srcset="../.gitbook/assets/SE_findmission_dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/image (56).png" alt="A player finding a mission in a small event"></picture><figcaption><p>Getting a secondary mission. Look for a small event that begins with <span data-gb-custom-inline data-tag="emoji" data-code="1f4dc">📜</span></p></figcaption></figure>
 
-Gems that are earned by completing campaign and daily missions can be spent on the missions shop. You can access the latter with the `/missionsshop` command.
+### Campaign updates
 
-It is divided in 3 categories:
+When the campaign :book: is updated, the new missions are not necessarily placed at the end: they can also be added in the middle.
+
+To keep mission rewards :chart\_with\_upwards\_trend: fair between players and let everyone do every mission, a player who completes a campaign mission :book: is sent to **the first mission they have not completed yet**, which can come before the one they have just finished. They get back to their furthest position once they have completed all the missions added in between.
+
+### The King's Challenge
+
+Every Monday, the king issues a new challenge: the points :medal: earned during the week let you reach 7 levels, then a champion level aimed at the best players. You can follow your progress in the "The King's Challenge" tab of the `/missions` command.
+
+The scores to reach are calculated again every week from the best scores of the previous weeks. Only the first level always stays at 2,000 points :medal:. Each level is rewarded as soon as it is reached, once per week:
+
+| Level    | Money :moneybag: | Tokens :coin: | Gems :gem: |
+| -------- | ---------------- | ------------- | ---------- |
+| 1        | 750              | 2             | 0          |
+| 2        | 1,250            | 2             | 0          |
+| 3        | 1,750            | 3             | 1          |
+| 4        | 2,500            | 3             | 1          |
+| 5        | 3,250            | 4             | 1          |
+| 6        | 4,250            | 5             | 2          |
+| 7        | 5,500            | 6             | 2          |
+| Champion | 10,000           | 8             | 3          |
+
+{% hint style="warning" %}
+The tokens from the challenge can take you above the limit of 20, but you won't receive any if you already have 20 tokens or more.
+{% endhint %}
+
+### Quests
+
+The "Quests" tab of the `/missions` command follows the great discoveries of the kingdom, as steps to complete in order. Quests give no reward by themselves, but they tell you the conditions to meet for the current step. There are two of them for now: Expedition Talismans and The Gardener's Seeds.
+
+### Spending your gems <a href="#the-missions-shop" id="the-missions-shop"></a>
+
+Gems can be earned from campaign missions, daily missions and the King's Challenge, but not from secondary missions. You can spend them on various services: at the royal market of the King's Castle, at the veterinarians of Seawynne and Claire de Ville, or to pay the captain of the boat to the [mysterious islands](../notions-avancees/mysterious-islands.md).
+
+Purchases are divided into 3 categories:
 
 {% tabs %}
 {% tab title="Resources" %}
-* King's Money gives a random amount of money ranging from 5150 to 7850:moneybag:. It costs 50 gems.
-* King's Treasure grants you an item with a minimum rarity of Special. This one costs 30 gems.
-* Kings's fervor offers you 1000 points but can only be used once a week. Its price is over 5 gems.
+* King's money :moneybag: gives you a random amount of money between 5,150 and 7,850 :moneybag:. It costs 50 gems.
+* King's treasure :crown: gives you an item with a minimum rarity of Special. It costs 30 gems.
+* King's fervor :medal: gives you 1,000 points but can only be used once per week. It costs 5 gems.
+
+These purchases are found at the :gem: royal market of the King's Castle.
 {% endtab %}
 
 {% tab title="Utilities" %}
-* The mission change allows you, as its name indicates, to pass a secondary mission and replace it with another randomly picked mission. This option costs 10 gems.&#x20;
-* King's court vet gives you informations about the pet that you currently own. The visit will be 3 gems.
+* The Mission change :receipt:, as its name suggests, lets you skip a secondary mission :scroll: and replace it with a new random one. The first one is free, then the price goes up by 1 :gem: with each use. The price is reset every week. It is available at the royal market.
+* The veterinarians :health\_worker: give you information about the pet you currently have. This costs 3 gems and is available in Seawynne and Claire de Ville.
+* Gems :gem: are also used to apply [enchantments](../notions-avancees/materials-and-enchantments.md#enchantments) or to upgrade a piece of equipment to level 5.
 {% endtab %}
 
 {% tab title="Prestige" %}
-* The "Master of Quests" badge is unique and shows your investment in missions. You can obtain it for 150 gems.
+* The Quest Master badge :ring: is a unique badge that shows your dedication to missions. You can get it for 150 gems at the royal market.
 {% endtab %}
 {% endtabs %}
-
-<figure><picture><source srcset="../.gitbook/assets/missionsshop_dark (1).png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/missionsshop_light (1).png" alt=""></picture><figcaption><p>Here's the missions shop</p></figcaption></figure>

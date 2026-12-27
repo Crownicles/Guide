@@ -1,20 +1,16 @@
----
-tags:
-  - lightly-outdated
----
-
 # State alteration
 
-The state alteration defines the current user's status. Some alterations might affect some of the games' actions.
+A player's state alteration defines their current situation. Some of them prevent the player from doing certain actions in the game.
 
-### &#x20;List of the different alterations
+### List of the different alterations
 
-| :smiley:              | No state alteration | **Ø**        |
+| Symbol                | State alteration    | Waiting time |
 | --------------------- | ------------------- | ------------ |
+| :smiley:              | No state alteration | **Ø**        |
 | :baby:                | Beginning status    | **Ø**        |
 | :scream:              | Scared              | **15min**    |
 | :confounded:          | Confused            | **40min**    |
-| :drooling\_face:      | Starving            | **50m**      |
+| :drooling\_face:      | Starving            | **50min**     |
 | :cold\_face:          | Frozen              | **1h**       |
 | :foot:                | Hurting feet        | **1h50**     |
 | :sleeping:            | Asleep              | **Variable** |
@@ -22,39 +18,41 @@ The state alteration defines the current user's status. Some alterations might a
 | :face\_with\_monocle: | Lost                | **4h30**     |
 | :head\_bandage:       | Injured             | **5h**       |
 | :nauseated\_face:     | Sick                | **5h30**     |
-| :dizzy\_face:         | Strongly injured    | **11h**      |
-| :lock:                | Locked              | **24h**      |
+| :dizzy\_face:         | Seriously injured    | **11h**      |
+| :lock:                | Jailed              | **24h**      |
 | :clock2:              | Busy                | **Variable** |
 | :skull:               | Dead                | **Ø**        |
 
 {% hint style="warning" %}
-The "Locked" state alteration is the only alteration that restrains access to the shop. Also, it cannot be removed with a guild reward.
+The "Jailed" state alteration is the only one that you cannot cure yourself. It is also the only one that cannot be removed by a guild reward.
 {% endhint %}
 
 {% hint style="danger" %}
-The "Dead" status locks every bot's command, expect`/respawn.`
+The "Dead" state alteration blocks almost every command of the bot: use the `/respawn` command to resume your adventure.
 {% endhint %}
 
-### Alteration state care
+### Curing state alterations
 
-Except the "Dead" state, every alteration can be cured by themselves over time.
+Except the "Dead" state, state alterations go away by themselves over time.
 
 It is still possible to get rid of an alteration without waiting, though.
 
-#### Get an "Heal state alterations"
+#### Getting a state alteration cure
 
-You can purchase a status effect cure from the shop using the `/shop` command. This purchase will cost you 510 of money or less, depending on the time remaining. This purchase will cancel your status alteration and advance your journey by 10 minutes , allowing you to obtain a new report.
+You can buy a cure with a button when using the `/report` command. It costs 510 :moneybag: or less, depending on the time remaining. It cancels your state alteration and advances your journey by 10 minutes, allowing you to obtain a new report.
 
 {% hint style="info" %}
-The alteration state care is also one of the rewards of the guild daily command from a certain level.
+The state alteration cure is also one of the guild daily rewards, obtained with the `/guilddailybonus` command.
 {% endhint %}
 
 {% hint style="warning" %}
-Tokens are the only way to cure the ‘busy' status effect; you may need up to five for the longest ones.
+Tokens :coin: are the only way to cure the "Busy" state alteration yourself (a guild reward can also remove it). You may need up to 5 of them for the longest ones.
+
+The "Jailed" state alteration :unlock: can only be cured if another player pays a bail of 3,000 :moneybag: with the `/unlock` command.
 {% endhint %}
 
-#### Various way to make time go faster
+#### Various ways to make time go faster
 
-Some objects and some potions can make the time go faster for some moment. When those are used, it is like if the time was going forward faster, but only for you.
+Some objects and potions can make time go forward. When you use them, it is as if the time had passed, but only for your character.
 
 You can also move forward 10 minutes on your journey by using tokens :coin:.
