@@ -30,15 +30,40 @@ Lors d'une mise à jour de la campagne :book:, les missions ajoutées ne sont pa
 
 Pour garantir l'équité entre les joueurs concernant les gains :chart\_with\_upwards\_trend: des missions et permettre à tous de faire toutes les missions, la campagne amène le joueur qui a terminé une quête :book: à **la première mission non accomplie**, qui peut être antérieure à celle qu'il vient de terminer. Il retrouvera sa position la plus haute après avoir accompli toutes les missions intermédiaires ajoutées entre temps.&#x20;
 
+### Le défi du roi
+
+Chaque lundi, le roi lance un nouveau défi : les points :medal: gagnés pendant la semaine permettent de relever 7 paliers, puis un palier du champion visé par les meilleurs joueurs. Votre progression s'affiche dans l'onglet « Défi du roi » de la commande `/missions`.
+
+Les scores à atteindre sont recalculés chaque semaine à partir des meilleurs scores des semaines précédentes ; seul le premier palier reste fixé à 2 000 points :medal:. Chaque palier est récompensé dès qu'il est relevé, une seule fois par semaine :
+
+| Palier | Argent :moneybag: | Jetons :coin: | Gemmes :gem: |
+| ------ | ----------------- | ------------- | ------------ |
+| 1 | 750 | 2 | 0 |
+| 2 | 1 250 | 2 | 0 |
+| 3 | 1 750 | 3 | 1 |
+| 4 | 2 500 | 3 | 1 |
+| 5 | 3 250 | 4 | 1 |
+| 6 | 4 250 | 5 | 2 |
+| 7 | 5 500 | 6 | 2 |
+| Champion | 10 000 | 8 | 3 |
+
+{% hint style="warning" %}
+Les jetons du défi peuvent vous faire dépasser la limite de 20, mais vous n'en recevrez aucun si vous avez déjà 20 jetons ou plus.
+{% endhint %}
+
+### Les quêtes
+
+L'onglet « Quêtes » de la commande `/missions` retrace les grandes découvertes du royaume sous forme d'étapes à accomplir dans l'ordre. Les quêtes ne rapportent rien par elles-mêmes, mais elles vous indiquent les conditions à remplir pour l'étape en cours. Il en existe deux pour le moment : les talismans d'expédition et les graines du jardinier.
+
 ### Dépenser ses gemmes <a href="#magasin-des-missions" id="magasin-des-missions"></a>
 
-Les gemmes peuvent être gagnées dans les missions de campagne et journalières mais pas dans les missions secondaires. Elles peuvent être dépensées dans divers services, que ce soit au marché royal du Château, chez les vétérinaires de Mergagnan et Claire de Ville ou pour payer le capitaine du bateau en direction des [iles-mysterieuses.md](../notions-avancees/iles-mysterieuses.md "mention").
+Les gemmes peuvent être gagnées dans les missions de campagne, les missions journalières et le défi du roi, mais pas dans les missions secondaires. Elles peuvent être dépensées dans divers services, que ce soit au marché royal du Château, chez les vétérinaires de Mergagnan et Claire de Ville ou pour payer le capitaine du bateau en direction des [iles-mysterieuses.md](../notions-avancees/iles-mysterieuses.md "mention").
 
 Les achats se divisent en 3 catégories :
 
 {% tabs %}
 {% tab title="Ressources" %}
-* L'argent du roi :moneybag:permet de recevoir une quantité d'argent aléatoire entre 5150 et 7850 :moneybag:. Il coûte 50 gemmes.
+* L'argent du roi :moneybag: permet de recevoir une quantité d'argent aléatoire entre 5150 et 7850 :moneybag:. Il coûte 50 gemmes.
 * Le trésor du roi :crown: vous octroie un objet ayant pour rareté minimale Spécial. Il coûte 30 gemmes.
 * La ferveur du roi :medal: vous donne 1 000 points mais ne peut être utilisée qu'une fois par semaine. Elle coûte 5 gemmes.
 
@@ -56,4 +81,4 @@ Ces achats sont situés sur le :gem: marché royal du Château du Roi.
 {% endtab %}
 {% endtabs %}
 
-<figure><picture><source srcset="../.gitbook/assets/MarcheRoyal_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/MarcheRoyal_clair (1).png" alt="Magasin de missions , visible grâce à la commande /magasinmissions"></picture><figcaption><p>Affichage du marché royal</p></figcaption></figure>
+<figure><picture><source srcset="../.gitbook/assets/MarcheRoyal_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/MarcheRoyal_clair (1).png" alt="Le marché royal du Château du Roi"></picture><figcaption><p>Affichage du marché royal</p></figcaption></figure>

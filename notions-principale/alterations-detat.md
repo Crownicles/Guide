@@ -28,7 +28,7 @@ L'altération d'état "Enfermé" est la seule altération d'état qui ne peut ê
 {% endhint %}
 
 {% hint style="danger" %}
-L'altération d'état "Mort" bloque la totalité des commandes du bot excepté la commande `/revivre`.
+L'altération d'état "Mort" bloque la quasi-totalité des commandes du bot : utilisez la commande `/revivre` pour reprendre l'aventure.
 {% endhint %}
 
 ### Soin des altérations d'état
@@ -39,16 +39,16 @@ Il est cependant possible de soigner une altération d'état autrement qu'en att
 
 #### Obtention d'un "soin des altérations d'état"
 
-Il est possible d'acheter un soin des altérations d'état à l'aide d'un bouton, lors de la commande `/rapport.` Cet achat vous coûtera 510 d'argent ou moins en fonction de la durée restante. Il annulera votre altération d'état et avancera votre voyage de 10m vous permettant d'obtenir un nouveau rapport.
+Il est possible d'acheter un soin des altérations d'état à l'aide d'un bouton, lors de la commande `/rapport`. Cet achat vous coûtera 510 d'argent ou moins en fonction de la durée restante. Il annulera votre altération d'état et avancera votre voyage de 10m vous permettant d'obtenir un nouveau rapport.
 
 {% hint style="info" %}
-Le soin d'altération d'état est également une récompense de la récompense journalière de guilde à partir d'un certain niveau de guilde.
+Le soin d'altération d'état fait également partie des récompenses journalières de guilde, obtenues avec la commande `/bonusjournalierguilde`.
 {% endhint %}
 
 {% hint style="warning" %}
-Les jetons :coin: sont le seul moyen de soigner l'altération d'état occupé, il peut vous en falloir jusqu'à 5 pour les plus longues.
+Les jetons :coin: sont le seul moyen de soigner vous-même l'altération d'état occupé (une récompense de guilde peut aussi la retirer), il peut vous en falloir jusqu'à 5 pour les plus longues.
 
-L'altération enfermé :unlock: ne peut être soigné que si un autre joueur paye une caution de 3 000 :moneybag:.
+L'altération enfermé :unlock: ne peut être soignée que si un autre joueur paye une caution de 3 000 :moneybag: avec la commande `/delivrer`.
 {% endhint %}
 
 <figure><picture><source srcset="../.gitbook/assets/SoinAlte_sombre (1).png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/SoinAlte_clair.png" alt="Soin d&#x27;altération d&#x27;état contre de l&#x27;argent"></picture><figcaption><p>Soin d'altération d'état contre un peu d'argent <span data-gb-custom-inline data-tag="emoji" data-code="1f4b0">💰</span></p></figcaption></figure>
@@ -57,4 +57,4 @@ L'altération enfermé :unlock: ne peut être soigné que si un autre joueur pay
 
 Certains objets et potions permettent de faire avancer le temps plus rapidement pendant un temps donné. Lorsque ces derniers sont utilisés, c'est comme si le temps s'était écoulé, mais seulement pour votre personnage.
 
-Il est aussi aussi possible d'avancer sur votre voyage de 10m en utilisant des jetons :coin:.
+Il est aussi possible d'avancer sur votre voyage de 10m en utilisant des jetons :coin:.

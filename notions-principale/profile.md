@@ -37,7 +37,8 @@ Cette ligne correspond aux statistiques liées aux [combats](combats.md). On y r
 ### [Missions](missions.md)
 
 * Votre nombre de gemmes :gem:
-* Votre avancement dans la campagne en pourcentage
+* Votre avancement dans la campagne en pourcentage :book:
+* Votre palier atteint cette semaine dans le défi du roi :fleur\_de\_lis:
 
 ### Classement et score
 
@@ -70,7 +71,7 @@ Vous pouvez créer ou rejoindre une [guilde](guildes.md) :stadium:.
 
 ### Destination
 
-C'est l'endroit où vous dirigez sur la carte.
+C'est l'endroit où vous vous dirigez sur la carte.
 
 ### [Familier](familiers.md)
 
@@ -78,7 +79,7 @@ Un animal qui vous accompagne dans votre aventure.
 
 ### Niveau de cuisine
 
-Il s'agit de l'expérience accumulée lors des préparations de différentes recettes, ce qui vous octroie un grade de cuisinier.&#x20;
+Il s'agit de l'expérience accumulée lors des préparations de différentes recettes, ce qui vous octroie un grade de cuisinier. Cette ligne n'apparaît que si votre maison dispose d'une cuisine.&#x20;
 
 ### Badges
 

@@ -16,7 +16,7 @@ Le choix de classe dépend de votre niveau, il existe **5 paliers** de classes d
 Au total, il y a 25 classes disponibles dans le jeu.
 {% endhint %}
 
-Pour changer de classe, et à condition que votre personnage soit au moins niveau 4 et que vous n'avez pas changé de classe récemment, vous devez utiliser la commande `/classes`, puis choisir dans la liste la classe que vous souhaitez.
+Pour changer de classe, et à condition que votre personnage soit au moins niveau 4 et que vous n'ayez pas changé de classe récemment, vous devez utiliser la commande `/classes`, puis choisir dans la liste la classe que vous souhaitez.
 
 ### Liste des classes
 
@@ -31,11 +31,7 @@ Pour changer de classe, et à condition que votre personnage soit au moins nivea
 <figure><picture><source srcset="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 184256.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/tier5.png" alt="Liste des classes de niveau 5"></picture><figcaption><p>Classes de palier 5 (qui sont des améliorations de celles de palier 4, à l'exception du mage)</p></figcaption></figure>
 
 {% hint style="danger" %}
-Afin d'éviter de nombreux changements de classe, un délai minimum est imposé entre deux changements :
-
-* Paliers 1 et 2 : 1 semaine
-* Paliers 3 et 4 : 2 semaines
-* Palier 5 : 3 semaines.
+Afin d'éviter de nombreux changements de classe, un délai minimum d'**une semaine** est imposé entre deux changements, quel que soit votre palier.
 {% endhint %}
 
 ### Statistiques des classes

@@ -52,7 +52,7 @@ Une fois un choix réalisé par le joueur, ce dernier peut cliquer sur une réac
 
 ### Destination :
 
-Après un évènement, le joueur est amené à choisir une destination. Il n'est pas possible pour un joueur de faire un retour sur ses pas (sauf si c'est le seul choix possible). C'est dans cette interface qu'il est aussi possible de faire le choix "Entrer en ville" si le joueur est arrivée à l'une des 6 villes et villages.
+Après un évènement, le joueur est amené à choisir une destination. Il n'est pas possible pour un joueur de faire un retour sur ses pas (sauf si c'est le seul choix possible). C'est dans cette interface qu'il est aussi possible de faire le choix "Entrer en ville" si le joueur est arrivé à l'une des 6 villes et villages.
 
 <picture><source srcset="../.gitbook/assets/Screenshot_20250619-164527.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Screenshot_20250617-125431.png" alt="Exemple de choix de destination"></picture>
 
@@ -62,11 +62,11 @@ Le temps indiqué entre parenthèses est le temps de voyage pour parvenir jusqu'
 
 ### Les jetons :coin::
 
-Les jetons sont une ressource primordial pour l'aventure et les voyages:
+Les jetons sont une ressource primordiale pour l'aventure et les voyages:
 
-* Ils sont l'unique moyen de soigner les altérations d'état **occupé** (et avance en plus le temps de 10m).
+* Ils sont l'unique moyen de soigner soi-même les altérations d'état **occupé** (et avancent en plus le temps de 10m).
 * Ils permettent d'avancer le trajet de 10m vous emmenant au mini-événement ou événement suivant.
 
 {% hint style="success" %}
-Vous en obtenez 3 par jour gratuitement et pouvez en posséder jusqu'à 20.
+Vous en obtenez 3 par jour gratuitement et pouvez en posséder jusqu'à 20 (certaines récompenses, comme celles des expéditions, peuvent dépasser cette limite). S'il vous en manque pour avancer, un marchand vous propose d'en acheter pour 375 :moneybag: l'unité, dans la limite de 10 par jour et 30 par semaine.
 {% endhint %}

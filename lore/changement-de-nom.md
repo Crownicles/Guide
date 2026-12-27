@@ -2,7 +2,7 @@
 
 Au cours de son histoire, le jeu a changé 2 fois de nom :
 
-A l'origine, le bot s'appellait Draft87'bot, qui était le format par défaut à sa création, et donc un nom temporaire. N'ayant pas d'autres idées que le nom DraftBot, ce dernier a été officiellement adopté le 8 Mai 2018 (soit juste après sa création) suite à un vote.
+A l'origine, le bot s'appelait Draft87'bot, qui était le format par défaut à sa création, et donc un nom temporaire. N'ayant pas d'autres idées que le nom DraftBot, ce dernier a été officiellement adopté le 8 Mai 2018 (soit juste après sa création) suite à un vote.
 
 <div data-full-width="false"><figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/image.png" alt=""><figcaption><p> </p></figcaption></figure></div>
 

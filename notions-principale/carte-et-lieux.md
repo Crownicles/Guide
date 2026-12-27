@@ -12,7 +12,7 @@ Le Château du Roi est l'endroit où le joueur pourra débuter son aventure et d
 
 ***
 
-#### :homes:**Cour du Château**
+#### :homes: **Cour du Château**
 
 Esplanade pavée reliant Boug-Coton aux portes du château royal. Les messagers s’y croisent avant d’accéder aux appartements du roi.
 
@@ -74,7 +74,7 @@ Ancienne grande route commerciale reliant le Berceau et Ville Forte, il ne reste
 
 #### :person\_rowing\_boat: **Rivière aux Crabes** :
 
-Tout est dans le nom. Une rivière très appréciée des poissonniers de Claire De Ville. Un enfant y aurait même vue un crabe aux pinces d’or.
+Tout est dans le nom. Une rivière très appréciée des poissonniers de Claire De Ville. Un enfant y aurait même vu un crabe aux pinces d’or.
 
 ***
 
@@ -98,7 +98,7 @@ Probablement l’un des endroits les plus fertiles de la région. Les premiers H
 
 #### :motorway: **Chemin aux Loups** :
 
-Petit chemin bordant la Rivière Vacarme. Le Chemin aux Loups est très dangereux. Pourquoi ? Pour ses renards extrêmement rusés évidement. Il paraît que l’un d’eux possède même un arc.
+Petit chemin bordant la Rivière Vacarme. Le Chemin aux Loups est très dangereux. Pourquoi ? Pour ses renards extrêmement rusés évidemment. Il paraît que l’un d’eux possède même un arc.
 
 ***
 
@@ -110,7 +110,7 @@ Comme son nom l’indique, ce chemin est assez particulier. Beaucoup de gens s�
 
 #### :cherry\_blossom: **L’Étendue** :
 
-Verte, plate et vaste, L'Étendue est idéale pour choisir sa route. On peut se diriger vers la Ville Forte, le Mont Célestrum, le Lac Mirage ainsi que les Marécages.
+Verte, plate et vaste, L'Étendue est idéale pour choisir sa route. On peut se diriger vers le Grand Axe, le Mont Célestrum, le Lac Mirage ainsi que la Route Marécageuse.
 
 ***
 

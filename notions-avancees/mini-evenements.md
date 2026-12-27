@@ -5,7 +5,7 @@ Il existe actuellement plusieurs types de mini-évènement dans le bot. Voici qu
 Plus la valeur de la rareté d'un mini-évènement est élevée, plus celui-ci est fréquent.
 
 {% hint style="info" %}
-Info supplémentaire :  pour le coté technique, la sélection aléatoire des mini-évènements se déroule ainsi : toutes les raretés de tous les mini-évènements sont additionnées, puis un nombre aléatoire entre 0 et le résultat est choisi aléatoirement, puis dans un ordre précis on soustrait à ce nombre la rareté de différents mini-évènements, et celui qui le fait atteindre 0 est choisi.
+Info supplémentaire :  pour le coté technique, la sélection aléatoire des mini-évènements se déroule ainsi : toutes les raretés des mini-évènements pouvant apparaître sur votre trajet sont additionnées, puis un nombre aléatoire entre 0 et le résultat est choisi aléatoirement, puis dans un ordre précis on soustrait à ce nombre la rareté de différents mini-évènements, et celui qui le fait atteindre 0 est choisi.
 {% endhint %}
 
 ## Marchand ambulant
@@ -107,7 +107,7 @@ Parfois, tout ne se passe pas comme prévu. Certains mini-évènements amènent 
 
 **Rareté : 1**
 
-Parfois, tout ne se passe pas comme prévu. Certain mini-évènements amènent à de gros malus. Heureusement, cela reste très rare !
+Parfois, tout ne se passe pas comme prévu. Certains mini-évènements amènent à de gros malus. Heureusement, cela reste très rare !
 
 | Malus             | Effet                                                |
 | ----------------- | ---------------------------------------------------- |
@@ -167,7 +167,7 @@ Gains possibles (20%) :&#x20;
 Malus :&#x20;
 
 * 10 minutes :clock1: (100%)
-* 175 :money\_with\_wings: (10%)
+* 175 :money\_with\_wings: (16%)
 {% endtab %}
 {% endtabs %}
 
@@ -195,10 +195,10 @@ Il existe une multitude de phrases en fonction de la situation de la personne qu
 * Guilde puissante
 * Membre de l'équipe technique
 * Débutant
-* Niveau 50 ou plus
+* Niveau 115 ou plus
 * Même classe que le joueur
 * Même guilde
-* Points du classement de la semaine
+* Top 5 du classement de la semaine
 * Peu ou beaucoup de vie
 * Inactif
 * Mieux ou moins bien classé
@@ -208,15 +208,15 @@ Il existe une multitude de phrases en fonction de la situation de la personne qu
 * Altération d'état
 * Inventaire du joueur
 * Classe du joueur
-* Badges :shinto\_shrine:/:compass:/ :revolving\_hearts:/ :ring:
-* Ligue supérieur ou identique
+* Badges :shinto\_shrine:/:compass:/ :feet:/ :ring:
+* Ligue élevée ou identique à la vôtre
 * Classement glorieux
 * Beaucoup de gemmes
 * Beaucoup de jetons
 * Possède le talisman d'ancrage ou de clonage
 * Même familier
 * Familier de type volant ou aquatique
-* Victoire contre le titan de magma/le seigneur des glaces/la reine des glaces
+* Victoire contre le titan de magma/le seigneur des glaces/la reine des glaces/le kraken/le léviathan
 
 </details>
 
@@ -242,15 +242,16 @@ Vous découvrirez une information à propos du bot.
 
 * Moyenne des points totaux des joueurs
 * Moyenne des points durant la semaine
-* Nombre de joueurs qui ont commencé leur aventure
+* Nombre de joueurs qui n'ont pas commencé leur aventure
 * Moyenne du niveau des joueurs
+* Argent moyen des joueurs
 * Argent total en circulation
 * Balance du joueur le plus riche
 * Nombre de familiers dressés
 * Nombre de familiers fielleux
 * Pourcentage de familiers femelles dans le jeu
 * Pourcentage de familiers mâles dans le jeu
-* Moyenne du niveau des guilde
+* Moyenne du niveau des guildes
 * Nombre de joueurs d'une classe
 * Nombre de joueurs voyageant sur votre chemin&#x20;
 
@@ -352,6 +353,7 @@ Ce mini-évènement vous contera une histoire à propos d'un membre de l'équipe
 * LePourfendeur
 * Ines
 * romain22222
+* Asemerald
 * Izuku
 * Draft
 * Royal
@@ -369,6 +371,7 @@ Ce mini-évènement vous contera une histoire à propos d'un membre de l'équipe
 * symsym
 * Pagotortoise
 * Voltou
+* Aiko
 * Ntalcme
 * aureochocob0n
 * BananePlantain
@@ -410,7 +413,7 @@ Vous n'obtiendrez ce mini-évènement que si votre énergie n'est pas déjà com
 {% endhint %}
 
 {% hint style="info" %}
-La guérisseuse ne se balade qu'autour de Claire De Ville.&#x20;
+La guérisseuse ne se balade qu'autour de Claire de Ville.&#x20;
 {% endhint %}
 
 <figure><picture><source srcset="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 193145.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 193135.png" alt=""></picture><figcaption><p>Exemple de récupération d'énergie</p></figcaption></figure>
@@ -431,7 +434,7 @@ Ce mini-évènement n'apparaîtra plus si votre guilde atteint le niveau 150.&#x
 
 **Rareté : 3**
 
-Durant votre voyage, il vous arrivera de récupérer des points de vies (entre 1:heart:et 4:heart:).&#x20;
+Durant votre voyage, il vous arrivera de récupérer des points de vie (entre 1:heart:et 4:heart:).&#x20;
 
 {% hint style="info" %}
 Ce mini-évènement n'apparait pas si votre vie est déjà au maximum.
@@ -469,7 +472,7 @@ Si vous êtes de la classe **Mage Mystique** :mage:, un quatrième choix s'offri
 {% endhint %}
 
 {% hint style="info" %}
-Chaque choix permet à la première réussite de débloquer une recette de cuisine.
+Réussir une potion permet aussi de débloquer une recette de cuisine, jusqu'à ce que vous connaissiez toutes celles de la sorcière.
 {% endhint %}
 
 <figure><picture><source srcset="../.gitbook/assets/SE_witch_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/SE_witch_clair.png" alt=""></picture><figcaption><p>Exemple de rencontre avec la sorcière</p></figcaption></figure>
@@ -487,7 +490,8 @@ Les potions reçues dépendent des choix, mais vous pourrez toujours obtenir une
 :bubbles: Potion de vitesse :rocket: moyenne\
 :wind\_blowing\_face: Potion de vitesse :rocket: puissante\
 :wilted\_rose: Potion de défense :shield: faible\
-:ice\_cube: Potion de défense :shield:puissante\
+:turtle: Potion de défense :shield: moyenne\
+:ice\_cube: Potion de défense :shield: puissante\
 :rat: / :scorpion: / :snake: / :spider: Potion d'attaque :dagger: faible\
 :tooth: Potion d'attaque :dagger:  moyenne\
 :dragon: Potion d'attaque :dagger: puissante\
@@ -495,14 +499,14 @@ Les potions reçues dépendent des choix, mais vous pourrez toujours obtenir une
 :green\_apple: / :apple: / :mushroom: / :drop\_of\_blood: / :rose:Potion de vie :heart: faible\
 :honey\_pot: Potion de vie :heart: moyenne\
 :anatomical\_heart: Potion de vie :heart:\
-:bird: / :package: Potion quelconque\
+:feather: / :package: Potion quelconque\
 :test\_tube: Potion quelconque moyenne\
 :beer: Permet de boire un alcool\
 :spider\_web: Sans effet :x:
 {% endtab %}
 
 {% tab title="Actions" %}
-:crystal\_ball: Potion de temps :clock1030: moyenne \
+:crystal\_ball: / :snowflake: Potion de temps :clock1030: moyenne \
 :alembic: Potion de temps :clock1030: puissante (55 min :clock2:)\
 :fire: Potion d'attaque :dagger: puissante (30 min :clock2:)\
 :thermometer: Potion d'attaque :dagger: moyenne (15 min :clock2:)\
@@ -523,11 +527,11 @@ Vous rencontrez un marchand qui vous donne une récompense parmi celles-ci :
 
 * Des friandises si votre niveau est inférieur au niveau 30 et que votre entrepôt vous le permet.
 * Des soupes ultimes si votre niveau est supérieur ou égal au niveau 30 et que votre entrepôt vous le permet.
-* Un équipement aléatoire, dépendant de votre niveau, si le niveau de votre guilde est supérieur ou égal au niveau 30.
+* Un équipement aléatoire, dépendant de votre niveau, si votre niveau est supérieur ou égal au niveau 30.
 
 Si vous n'avez pas de guilde, vous recevrez de l'argent.
 
-Gaspard-Jo peut aussi vendre diverses recettes de cuisines, dont les prix progressifs sont : 15 - 50 - 100 - 250 - 500 - 750 - 1000 - 1250 - 1500 :moneybag:.
+Gaspard-Jo peut aussi vendre diverses recettes de cuisines, dont les prix progressifs sont : 15 - 50 - 100 - 200 - 350 - 500 - 750 :moneybag:.
 
 <figure><picture><source srcset="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 193704.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 193715.png" alt=""></picture><figcaption><p>Exemple de mini-évènement du marchand ultime de nourriture</p></figcaption></figure>
 
@@ -554,7 +558,7 @@ Ce mini-évènement ne se déclenche qu'au bord d'un point d'eau, une seule fois
 {% endhint %}
 
 {% hint style="warning" %}
-Ce mini-évènement ne se déclenche que si êtes au moins niveau 20.
+Ce mini-évènement ne se déclenche que si vous êtes au moins niveau 20 et que vous appartenez à une guilde.
 {% endhint %}
 
 <figure><picture><source srcset="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 193928.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 193938.png" alt=""></picture><figcaption><p>et c'est parti !</p></figcaption></figure>
@@ -565,7 +569,7 @@ Ce mini-évènement ne se déclenche que si êtes au moins niveau 20.
 
 **Rareté : 2**
 
-Ce mini-événement vous fera rencontrer Aldéric, un marchand qui vous proposera un équipement de la rareté épique à la rareté légendaire (voir [items.md](../notions-principale/items.md "mention")) à l'exceptions des potions.
+Ce mini-événement vous fera rencontrer Aldéric, un marchand qui vous proposera un équipement de la rareté épique à la rareté légendaire (voir [items.md](../notions-principale/items.md "mention")) à l'exception des potions.
 
 {% hint style="info" %}
 Voyager sur le chemin de la :motorway: **Route des merveilles** réduira considérablement le prix de l'achat sinon vous avez 10% de chance d'avoir une réduction mais moins considérable.
@@ -590,7 +594,7 @@ Ce mini-événement vous fera rencontrer un individu mystérieux qui vous propos
 
 **Rareté: 5**
 
-Ce mini-événement vous fera rencontrer Talvar, un nain amoureux de la cause animale. Il vous récompensera avec une gemme à chaque nouvelle espèce que vous lui présenterait si votre animal n'est pas fielleux (sinon il vous réprimandera vertement). Une fois toutes les espèces répertoriés (mâle ou femelle n'a pas d'importance), vous gagnerez en signe de profond respect le [badge](badges.md) :feet: (et de l'argent si vous l'avez déjà) .
+Ce mini-événement vous fera rencontrer Talvar, un nain amoureux de la cause animale. Il vous récompensera avec une gemme à chaque nouvelle espèce que vous lui présenterez si votre animal n'est pas fielleux (sinon il vous réprimandera vertement). Une fois toutes les espèces répertoriées (mâle ou femelle n'a pas d'importance), vous gagnerez en signe de profond respect le [badge](badges.md) :feet: (et de l'argent si vous l'avez déjà) .
 
 <figure><picture><source srcset="../.gitbook/assets/Capture d&#x27;écran 2025-06-22 120719.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Capture d&#x27;écran 2025-06-22 120730.png" alt=""></picture><figcaption><p>On raconte que son amour des animaux est aussi immense que sa richesse.</p></figcaption></figure>
 
@@ -602,7 +606,7 @@ Ce mini-événement n'apparaît qu'autour du Mont Célestrum.
 
 **Rareté : 3**&#x20;
 
-Ce mini-événement  vous fera rencontrer Sir Rowan, ancien capitaine de la garde royale.Il vous présentera les différentes attaques du jeu qu'elles soient humaines ou monstrueuses.
+Ce mini-événement  vous fera rencontrer Sir Rowan, ancien capitaine de la garde royale. Il vous présentera les différentes attaques du jeu qu'elles soient humaines ou monstrueuses.
 
 <figure><picture><source srcset="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 194531.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 194650.png" alt=""></picture><figcaption></figcaption></figure>
 
@@ -634,7 +638,7 @@ Selon le régime, le type de nourriture ainsi que le succès, le familier gagner
 
 <figure><picture><source srcset="../.gitbook/assets/SE_petfood_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/SE_petfood_clair.png" alt=""></picture><figcaption></figcaption></figure>
 
-Bien que tous les types de nourritures peuvent apparaître, certains biomes favorisent certaines senteurs. Ainsi, les routes :motorway:, forêts :deciduous\_tree: et plaines :ear\_of\_rice: favorisent les salades :leafy\_green: (+3 :revolving\_hearts:), la viande :cut\_of\_meat: (+3 :revolving\_hearts:) se trouve plus souvent dans les rivières :park:, lacs :ocean: et plages :beach:, tandis que les villes :homes: présentent généralement des senteurs agréables pour tous (+1 :revolving\_hearts:). Attention, les montagnes :mountain: et déserts :desert: ont plus souvent des nourritures médiocres (0 ou plus rarement -1 :revolving\_hearts:).&#x20;
+Bien que tous les types de nourritures peuvent apparaître, certains biomes favorisent certaines senteurs. Ainsi, la plupart des routes :motorway:, les forêts :deciduous\_tree: et les plaines :ear\_of\_rice: favorisent les salades :leafy\_green: (+3 :revolving\_hearts:), la viande :cut\_of\_meat: (+3 :revolving\_hearts:) se trouve plus souvent dans les rivières :park:, lacs :ocean:, plages :beach: et marais :herb:, tandis que les villes et villages :homes: présentent généralement des senteurs agréables pour tous (+1 :revolving\_hearts:). Attention, les montagnes :mountain: et déserts :desert: ont plus souvent des nourritures médiocres (0 ou plus rarement -1 :revolving\_hearts:).&#x20;
 
 {% hint style="info" %}
 Trouver de la nourriture sur la Route des Merveilles :motorway: garantit l'équivalent d'une soupe ultime :stew: !
@@ -675,7 +679,7 @@ Ce mini-événement est limité à une fois par trajet.
 <figure><picture><source srcset="../.gitbook/assets/SE_altar_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/SE_altar_clair.png" alt=""></picture><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-Les options de dons sont 100, 2% de la richesse du joueur, 10x le niveau du joueur. La dernière option propose différents paliers compris en 50 et 1500.
+Les options de dons sont 100, 2% de la richesse du joueur, 10x le niveau du joueur. La dernière option propose différents paliers compris entre 50 et 1500.
 {% endhint %}
 
 {% hint style="success" %}
@@ -699,7 +703,7 @@ Ce mini-événement vous fera rencontrer une fermière qui vous donnera de la sa
 La fermière peut aussi vendre des recettes :scroll: de cuisine, dont les prix progressifs sont : 15 - 50 - 100 - 250 - 500 - 750 - 1000 :moneybag:.&#x20;
 
 {% hint style="info" %}
-Ce mini-événement n'apparait que sur les routes proche d'une plaine et pas plus d'une fois par trajet.
+Ce mini-événement n'apparait que sur les routes proches d'une plaine et pas plus d'une fois par trajet.
 {% endhint %}
 
 <figure><picture><source srcset="../.gitbook/assets/SE_farmer_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/SE_farmer_clair.png" alt=""></picture><figcaption></figcaption></figure>
@@ -715,10 +719,10 @@ Ce mini-évènement permet de trouver entre 2 et 16 matériaux d'un même type, 
 Le lieu de départ ou d'arrivée définit ainsi un biome qui indique quel type de matériau sera fourni dans le mini-évènement.&#x20;
 
 {% hint style="info" %}
-Le biome choisit entre le départ et l'arrivée est aléatoire, pondéré par la proportion de trajet parcouru.
+Le biome choisi entre le départ et l'arrivée est aléatoire, pondéré par la proportion de trajet parcouru.
 {% endhint %}
 
-Ainsi, les montagnes :mountain: et grottes :hole: donneront des matériaux métalliques, les plaines :ear\_of\_rice:, forêts :evergreen\_tree: et côtes :ocean: donneront des matériaux naturels, les ruines :classical\_building: sont plus axées magie, les déserts :desert: fournissent des explosifs et les marais :herb: donnent des poisons.&#x20;
+Ainsi, les montagnes :mountain: donneront des matériaux métalliques, les plaines :ear\_of\_rice:, forêts :evergreen\_tree: et côtes :ocean: donneront des matériaux naturels, les ruines :classical\_building: sont plus axées magie, les grottes :hole: et déserts :desert: fournissent surtout des explosifs et les marais :herb: donnent des poisons.&#x20;
 
 10% des matériaux trouvés sont rares :fire:, 30% sont peu communs :small\_orange\_diamond:et le reste est commun :large\_orange\_diamond:.&#x20;
 
@@ -735,17 +739,19 @@ Le jardinier donne aux joueurs diverses graines, sous certaines conditions, peut
 <figure><picture><source srcset="../.gitbook/assets/SE_gardener_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/SE_gardener_clair.png" alt=""></picture><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-Ce mini-événement n'apparait que sur les routes proche d'une forêt (Forêt Célestrum, Bois Hurlant, Forêt du Vieillard).
+Ce mini-événement n'apparait que sur les routes proches d'une forêt (Forêt Célestrum, Bois Hurlant, Forêt du Vieillard).
 {% endhint %}
 
 {% hint style="warning" %}
-Vous ne pourrez avoir sur vous qu'une seule graine. Plantez-la pour récupérer la suivante.
+Vous ne pourrez avoir sur vous qu'une seule graine. Plantez-la pour récupérer la suivante. À partir de la deuxième graine, il faut aussi posséder une maison avec un jardin.
 {% endhint %}
 
 Voici la liste des graines fournies, que le joueur doit récupérer et planter dans l'ordre, avec leurs conditions associées et la durée de croissance (en terre moyenne) :&#x20;
 
-<table data-search="false"><thead><tr><th width="125">Graine</th><th width="122">Niveau min</th><th width="104.5">Coût</th><th width="287.5">Conditions</th><th width="150">Durée de croissance</th></tr></thead><tbody><tr><td>Herbe commune</td><td>8</td><td>0</td><td>Aucune</td><td>6h</td></tr><tr><td>Trèfle doré</td><td>15</td><td>250</td><td>Aucune</td><td>9h</td></tr><tr><td>Mousse lunaire</td><td>22</td><td>0</td><td>La nuit (23h-8h heure française) et en lune claire (>0.5)</td><td>12h</td></tr><tr><td>Racine de fer</td><td>30</td><td>850</td><td>Aucune</td><td>18h</td></tr><tr><td>Champignon nocturne </td><td>38</td><td>0</td><td>La nuit (23h-8h heure française)</td><td>1 jour 3h</td></tr><tr><td>Feuille venimeuse</td><td>48</td><td>0</td><td>Familier herbivore dressé</td><td>1 jour 12h</td></tr><tr><td>Bulbe de feu</td><td>58</td><td>0</td><td>En mage ou avec un familier de feu ou avec un équipement de feu</td><td>2 jours 6h</td></tr><tr><td>Plante carnée</td><td>68</td><td>0</td><td>Familier carnivore au moins épique <span data-gb-custom-inline data-tag="emoji" data-code="2b50">⭐</span></td><td>3 jours</td></tr><tr><td>Fleur de cristal</td><td>85</td><td>2500</td><td>Aucune</td><td>4 jours 12h</td></tr><tr><td>Arbre ancestral</td><td>100</td><td>0</td><td>Familier herbivore dressé au moins épique <span data-gb-custom-inline data-tag="emoji" data-code="2b50">⭐</span></td><td>6 jours</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="125">Graine</th><th width="122">Niveau min</th><th width="104.5">Coût</th><th width="287.5">Conditions</th><th width="150">Durée de croissance</th></tr></thead><tbody><tr><td>Herbe commune</td><td>8</td><td>0</td><td>Aucune</td><td>6h</td></tr><tr><td>Trèfle doré</td><td>15</td><td>250</td><td>Aucune</td><td>9h</td></tr><tr><td>Mousse lunaire</td><td>22</td><td>0</td><td>La nuit, ou avec un familier volant, ou après une nuit à l'auberge dans les dernières 24h</td><td>12h</td></tr><tr><td>Racine de fer</td><td>30</td><td>850</td><td>Aucune</td><td>18h</td></tr><tr><td>Champignon nocturne </td><td>38</td><td>0</td><td>La nuit, ou avec un familier nocturne, ou après une nuit à l'auberge dans les dernières 24h</td><td>1 jour 3h</td></tr><tr><td>Feuille venimeuse</td><td>48</td><td>0</td><td>Familier herbivore ou omnivore dressé</td><td>1 jour 12h</td></tr><tr><td>Bulbe de feu</td><td>58</td><td>0</td><td>En mage ou avec un familier de feu ou avec un équipement de feu</td><td>2 jours 6h</td></tr><tr><td>Plante carnée</td><td>68</td><td>0</td><td>Familier carnivore ou omnivore au moins épique <span data-gb-custom-inline data-tag="emoji" data-code="2b50">⭐</span></td><td>3 jours</td></tr><tr><td>Fleur de cristal</td><td>85</td><td>2500</td><td>Aucune</td><td>4 jours 12h</td></tr><tr><td>Arbre ancestral</td><td>100</td><td>0</td><td>Familier herbivore ou omnivore dressé au moins épique <span data-gb-custom-inline data-tag="emoji" data-code="2b50">⭐</span></td><td>6 jours</td></tr></tbody></table>
 
 {% hint style="info" %}
-Les familiers de feu sont le dragon :dragon: et le phénix :fire:. Les équipement de feu sont le Brûleur, l'épée du dragon, la lame du phénix, le pare-feu et le Soleil ou bien une arme avec l'enchantement Aspect de feu.
+La nuit dure de 23h à 8h en heure d'été française (22h à 7h en heure d'hiver).
+
+Les familiers de feu sont le dragon :dragon: et le phénix :fire:. Les équipements de feu sont le Brûleur, l'épée du dragon, la lame du phénix, le pare-feu et le Soleil.
 {% endhint %}

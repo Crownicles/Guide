@@ -4,7 +4,7 @@ description: Un guide à propos des guildes.
 
 # Guildes
 
-Une guilde permet de réunir jusqu'à 6 personnes, afin de gagner des récompenses journalières de plus en plus conséquentes à mesure de l'augmentation du niveau de la guilde (sauf les niveaux au-dessus de 100 qui sont essentiellement cosmétiques) . Le niveau maximum d'une guilde est 150.
+Une guilde permet de réunir jusqu'à 6 personnes, afin de gagner des récompenses journalières de plus en plus conséquentes à mesure de l'augmentation du niveau de la guilde (au-delà du niveau 100, les récompenses n'évoluent presque plus, mais les derniers niveaux permettent d'améliorer certains bâtiments du domaine de guilde). Le niveau maximum d'une guilde est 150.
 
 ### Comment créer une guilde ?
 
@@ -16,9 +16,9 @@ Vous pouvez ajouter une description à votre guilde avec la commande `/descripti
 Le nom d'une guilde est unique, il doit respecter un certain nombre de règles :
 
 * Utiliser au moins une lettre
-* Ne pas mettre plus de 2 espaces consécutifs
-* Les caractères spéciaux ne sont pas autorisés
-* Entre 2 et 14 caractères
+* Ne pas mettre plusieurs espaces consécutifs
+* Les caractères spéciaux ne sont pas autorisés (hormis les lettres accentuées courantes et la ponctuation simple)
+* Entre 2 et 15 caractères
 * Ne doit pas déjà être pris
 {% endhint %}
 
@@ -36,7 +36,7 @@ Un salon destiné à recueillir les annonces de recrutement est disponible sur l
 
 ### Comment voir les statistiques d'une guilde ?
 
-La commande `/guilde` permet d'afficher les informations de la guilde de la personne effectuant la commande. Elle affiche ainsi le nom de la guilde, son niveau, sa barre d'expérience, ses membres ainsi que ceux présents sur le [bateau](../notions-avancees/mini-evenements.md#voyage-vers-les-iles-mysterieuses) :ferry:, sur une [île mystérieuse](../notions-avancees/iles-mysterieuses.md) :island:ou les inactifs :ghost:.
+La commande `/guilde` permet d'afficher les informations de la guilde de la personne effectuant la commande. Elle affiche ainsi le nom de la guilde, son niveau, sa barre d'expérience, ses membres ainsi que ceux présents sur le [bateau](../notions-avancees/mini-evenements.md#voyage-vers-les-iles-mysterieuses) :ferry:, sur une [île mystérieuse](../notions-avancees/iles-mysterieuses.md) :island: ou les inactifs :ghost:.
 
 Il existe également 3 options à cette commande:
 
@@ -103,7 +103,7 @@ Vous pouvez mettre un aîné pour votre guilde avec la commande `/aineguilde`. L
 
 ### Qu'est-ce que le domaine de guilde ?&#x20;
 
-Le domaine de guilde est un ensemble de bâtiments que le chef de guilde peut installer dans une ville et améliorer, afin de fournir à ses membres des services de meilleur qualité. \
+Le domaine de guilde est un ensemble de bâtiments que le chef de guilde peut installer dans une ville et améliorer, afin de fournir à ses membres des services de meilleure qualité. \
 Tout d'abord, le chef de guilde doit installer son domaine dans une ville, grâce au :office\_worker:notaire. Cette action est gratuite. Il peut améliorer divers bâtiments. Le coût sera directement puisé dans une trésorerie commune. &#x20;
 
 <figure><picture><source srcset="../.gitbook/assets/DomaineGuilde_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/DomaineGuilde_clair.png" alt=""></picture><figcaption><p>Les différents bâtiments d'un domaine de guilde <span data-gb-custom-inline data-tag="emoji" data-code="1f3f0">🏰</span></p></figcaption></figure>
@@ -166,11 +166,12 @@ Le domaine de guilde peut être déplacé dans une autre ville pour 100 000 :mon
 
 ### Comment participer à la trésorerie ?
 
-Il y a 3 moyens de faire augmenter le trésor commun d'une guilde :&#x20;
+Il y a 4 moyens de faire augmenter le trésor commun d'une guilde :&#x20;
 
 * Donner de l'argent par la boutique, en se rendant au domaine de la guilde
 * En récompense quotidienne avec `/bonusjournalierguilde`&#x20;
 * En gagnant des points de guilde :mirror\_ball:, notamment sur les :island: îles mystérieuses. Chaque point gagné donne en plus 1 :moneybag: dans la trésorerie.
+* En vendant un familier à un joueur extérieur à la guilde avec `/vendrefamilier` : l'argent revient à la guilde du vendeur, moins la commission de 5% (350 :moneybag: maximum).
 
 {% hint style="info" %}
 À sa création, la guilde débute avec une trésorerie équivalent à son coût de création soit 5 000 :moneybag:.&#x20;

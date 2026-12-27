@@ -2,7 +2,7 @@
 
 ### La commande `/classement score`
 
-La commande `/classement score` (à ne pas confondre avec `/classement gloire`) est une commande qui sert à savoir qui sont les meilleurs joueurs de Crownicles en les classant avec leur nombre de points. Elle affiche également votre classement, et la page à laquelle vous vous trouvez. Vous verrez les joueurs par tranche de 15, avec leur pseudonyme, leur état, leur nombre de points et leur niveau.
+La commande `/classement score` (à ne pas confondre avec `/classement glorieux`) est une commande qui sert à savoir qui sont les meilleurs joueurs de Crownicles en les classant avec leur nombre de points. Elle affiche également votre classement, et la page à laquelle vous vous trouvez. Vous verrez les joueurs par tranche de 15, avec leur pseudonyme, leur état, leur nombre de points et leur niveau.
 
 <figure><picture><source srcset="../.gitbook/assets/ClassementScore_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/ClassementScore_clair.png" alt="Classement des points all-time de la page 1"></picture><figcaption><p>Exemple de classement général, montrant le top 15</p></figcaption></figure>
 
@@ -24,13 +24,13 @@ Dans la commande ci-dessus il ne faut pas écrire les <>. Par exemple, la comman
 
 Deux périodes sont disponibles pour le classement: "Depuis toujours" (par défaut) ou "Cette semaine". L'option `duree` permet de choisir la période durant laquelle les points sont comptabilisés.
 
-Exemple: `/classement score duree:🕥 Cette semaine.` affichera le classement selon les points comptabilisés sur la semaine.
+Exemple: `/classement score duree:🕤 Cette semaine.` affichera le classement selon les points comptabilisés sur la semaine.
 
 {% hint style="success" %}
 Les valeurs possibles pour chaque option sont proposées par Discord dans une liste. Donc aucun risque de se tromper dans la syntaxe car il n'est pas nécessaire de taper cette commande entièrement à la main!
 {% endhint %}
 
-Le classement de la semaine est réinitialisé tous les dimanches. Seul le premier du classement de la semaine reçoit un badge:
+Le classement de la semaine est réinitialisé chaque semaine, dans la nuit du dimanche au lundi. Seul le premier du classement de la semaine reçoit un badge:
 
 🎗️ `Personne ayant dominé un classement de la semaine`.
 

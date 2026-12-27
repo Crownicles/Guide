@@ -20,7 +20,7 @@ Lorsqu'un joueur demande un rapport, il collecte les points remportés par le pe
 
 Durant votre jeu, et si vous choisissez de prendre part à la communauté et d'échanger autour du bot, vous serez amené à apprendre le vocabulaire utilisé pour décrire certains éléments spécifiques du jeu. Voici une liste des principaux :
 
-:exclamation: **Évènement :** Un évènement, ou event, peut survenir lorsque le joueur effectue la commande `/rapport` pour demander un rapport. Si cela arrive, le joueur aura un choix à effectuer grâce aux réactions Discord.
+:exclamation: **Évènement :** Un évènement, ou event, peut survenir lorsque le joueur effectue la commande `/rapport` pour demander un rapport. Si cela arrive, le joueur aura un choix à effectuer grâce aux boutons sous le message.
 
 :question: **Mini-Évènement :** Entre deux évènements, le joueur peut obtenir des mini-évènements. Il y en a toutes les 9 minutes et 45 secondes environ. Ils ne nécessitent que très peu d'interaction avec le joueur (en dehors de la commande `/rapport`)
 
@@ -32,11 +32,11 @@ Durant votre jeu, et si vous choisissez de prendre part à la communauté et d'�
 
 :briefcase: **Équipement :** Des équipements peuvent être découverts par votre personnage lors de votre aventure. Ils seront rangés automatiquement dans votre inventaire.
 
-Il existe 4 types d'équipements :
+Il existe 5 types d'équipements :
 
-:dagger: **Arme :** Une arme est une pièce d'équipement qui augmente l'attaque lors des combats. Les armes sont équipées automatiquement.
+:dagger: **Arme :** Une arme est une pièce d'équipement qui augmente l'attaque lors des combats. Les armes sont équipées automatiquement si vous n'en portez pas déjà une.
 
-:shield: **Armure :** Une armure est une pièce d'équipement qui augmente la défense lors des combats. Les armures sont équipées automatiquement.
+:shield: **Armure :** Une armure est une pièce d'équipement qui augmente la défense lors des combats. Les armures sont équipées automatiquement si vous n'en portez pas déjà une.
 
 <img src="../.gitbook/assets/Potion2.png" alt="" data-size="line"> **Potion :** Une potion est une pièce d'équipement qui peut avoir divers effets. Certaines potions peuvent être bues par le joueur à l'aide de la commande `/boire`, d'autres ne peuvent pas être bues et sont utilisées automatiquement lors d'un combat.
 
@@ -44,6 +44,6 @@ Il existe 4 types d'équipements :
 Les potions sont les seules pièces d'équipement qui ne peuvent pas être revendues contre de l'argent. Vous pouvez néanmoins toujours vous en débarrasser sans contrepartie financière. &#x20;
 {% endhint %}
 
-:key2: **Objets :** Les objets peuvent avoir des effets divers, en combat ou pour l'aventure. En effet, l'inventaire du joueur dispose d'une réserve et d'un objet actif. Par défaut, les objets seront placés dans la réserve (si le joueur en possède une) qui peut contenir un à trois objets. Pour utiliser le pouvoir d'un objet, il faut le placer dans la case "objet actif" de l'inventaire en utilisant la commande `/equiper`. Il existe 2 catégories d'objets: combat et récompense journalière. Les objets de combat donnent des statistiques supplémentaires et les objets de récompenses peuvent être utilisés toutes les 22h avec la commande `/bonusjournalier`.
+:key2: **Objets :** Les objets peuvent avoir des effets divers, en combat ou pour l'aventure. En effet, l'inventaire du joueur dispose d'une réserve et d'un objet actif. Si vous avez déjà un objet actif, les nouveaux objets seront placés dans la réserve (si le joueur en possède une) qui peut contenir un à trois objets, et un de plus avec une maison suffisamment améliorée. Pour utiliser le pouvoir d'un objet, il faut le placer dans la case "objet actif" de l'inventaire en utilisant la commande `/equiper`. Il existe 2 catégories d'objets: combat et récompense journalière. Les objets de combat donnent des statistiques supplémentaires et les objets de récompenses peuvent être utilisés toutes les 22h avec la commande `/bonusjournalier`.
 
-**Artefacts :** Les artefacts peuvent avoir des effets divers qui influenceront votre aventure. Les artefacts sont équipées automatiquement.
+**Artefacts :** Les artefacts peuvent avoir des effets divers qui influenceront votre aventure. Les artefacts sont équipés automatiquement.

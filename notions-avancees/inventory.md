@@ -24,6 +24,8 @@ La première partie de l'inventaire est partagée comme suit:
 
 La seconde partie de l'inventaire sert à **stocker des équipements supplémentaires** que vous pourrez échanger avec vos équipements actifs en fonction de vos besoins.
 
+Des boutons permettent aussi de consulter vos matériaux, votre graine et les plantes que vous transportez.
+
 <figure><picture><source srcset="../.gitbook/assets/réserve_sombre (1).png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 190415.png" alt="Réserve de l&#x27;inventaire disponible en achetant des places d&#x27;invntaire dans le le /magasin"></picture><figcaption><p>Un exemple de réserve d'inventaire</p></figcaption></figure>
 
 {% hint style="info" %}
@@ -33,16 +35,20 @@ La réserve du joueur peut être améliorée chez le Tanneur, à Mergagnan. Diff
 * 1 emplacement pour une armure,
 * 3 emplacements pour des potions,
 * 3 emplacements pour des objets.
+
+Une [maison](../notions-principale/villes-et-maisons.md#les-niveaux-damelioration) de niveau 3 ou plus ajoute aussi des emplacements.
 {% endhint %}
 
 {% hint style="warning" %}
-Lors de l'achat d'un emplacement supplémentaire, le prix de l'amélioration de la réserve dans le magasin augmente en conséquence.
+Lors de l'achat d'un emplacement supplémentaire, le prix de l'amélioration de la réserve chez le Tanneur augmente en conséquence.
 {% endhint %}
 
 ### Interaction avec les objets de l'inventaire
 
 La commande `/bonusjournalier` permet d'utiliser un objet à effet journalier. Un objet peut être utilisé toutes les 22h minimum.
 
-La commande `/vendre` permet de vendre n'importe quel équipement situé dans la réserve d'un joueur.
+La commande `/boire` permet de consommer une potion de l'inventaire. Les potions de combat ne peuvent pas être bues ainsi.
+
+La commande `/vendre` permet de vendre n'importe quel équipement situé dans la réserve d'un joueur. Les potions ne rapportent rien : elles sont simplement jetées.
 
 La commande `/equiper` permet d'échanger les équipements actifs avec les équipements de la réserve.

@@ -8,10 +8,12 @@ Il existe 90 matériaux différents, regroupés en différents types, tels que l
 
 Ils peuvent être récupérés avec :&#x20;
 
-* Un [mini-évènement](mini-evenements.md#butin-de-materiaux) qui en donne entre 1 et 16 d'un seul type.
-* En butin d'[expédition de familier](../notions-principale/familiers.md#tableau-des-gains). Chaque type rapporte certains matériaux spécifiques.
+* Un [mini-évènement](mini-evenements.md#butin-de-materiaux) qui en donne entre 2 et 16 d'un seul type.
+* En butin d'[expédition de familier](../notions-principale/familiers.md#les-expeditions). Chaque type rapporte certains matériaux spécifiques.
 * En récompense après avoir battu un monstre des [îles mystérieuses](iles-mysterieuses.md).
 * Chez certains marchands, comme le bûcheron du Village Coco ou le marchand de matériaux de la Ville Forte.
+* En démontant un équipement chez le Ferrailleur de la Ville Forte.
+* En compostant des plantes dans le [jardin](../notions-principale/villes-et-maisons.md#le-jardinage), ou en fabriquant des matériaux à la cuisine.
 
 <figure><picture><source srcset="../.gitbook/assets/AchatMateriaux_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/AchatMateriaux_clair.png" alt=""></picture><figcaption><p>Un achat de matériaux au marchand de la Ville Forte </p></figcaption></figure>
 
@@ -46,7 +48,7 @@ L'enchanteur Mernil :crystal\_ball: est un personnage itinérant, qui se déplac
 {% hint style="info" %}
 Les enchantements Aspect de feu, de givre et de venin permettent d'augmenter les dégâts infligés d'une altération tout en acquérant une résistance à une altération.
 
-Les enchantements Attaque et Défense impactent directement les dégâts subis ou infligés par des attaques. Les altérations et familiers ne sont pas concernés.
+Les enchantements Attaque et Défense impactent directement les dégâts subis ou infligés par des attaques. Les familiers ne sont pas concernés. L'enchantement Défense réduit aussi les dégâts des altérations, mais Attaque ne les augmente pas.
 {% endhint %}
 
 {% hint style="info" %}
@@ -60,7 +62,7 @@ Seuls les enchantements de l'arme et de l'armure équipées sont appliqués.&#x2
 <figure><picture><source srcset="../.gitbook/assets/EnchanteurMernil_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/EnchanteurMernil_clair.png" alt="Image enchanteur Mernil avec une proposition d&#x27;enchantement (énergie max I) pour boucliers et armures. Elle coute 5000 d&#x27;argent et 9 gemmes"></picture><figcaption><p>Une proposition d'enchantement pour boucliers et armures par Mernil</p></figcaption></figure>
 
 {% hint style="warning" %}
-Un équipement déjà enchanté ne peut pas recevoir de nouvel enchantement. Il faut d'abord le désenchanter chez un forgeron.&#x20;
+Un équipement déjà enchanté ne peut pas recevoir de nouvel enchantement. Il faut d'abord le désenchanter chez l'enchanteur, gratuitement, ou transférer son enchantement vers un autre équipement chez un forgeron.
 {% endhint %}
 
 {% hint style="info" %}

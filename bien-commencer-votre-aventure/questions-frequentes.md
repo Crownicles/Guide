@@ -12,7 +12,7 @@ La commande `/langage` permet de choisir la langue dans laquelle parlera le bot 
 * le portugais.
 
 {% hint style="info" %}
-Le changement de langue ne s'applique qu'au joueur qui a fait la commande et non à tout le serveur ! De plus il est valable sur tout les serveurs où vous jouez.
+Le changement de langue ne s'applique qu'au joueur qui a fait la commande et non à tout le serveur ! De plus il est valable sur tous les serveurs où vous jouez.
 {% endhint %}
 
 ### Trouver la liste des commandes.
@@ -25,15 +25,18 @@ Vérifiez que vous avez donné les bonnes permissions au bot.
 
 Seules les permissions, ci-dessous, sont nécessaires pour faire fonctionner Crownicles :
 
+* Voir le salon
 * Envoyer des messages
 * Envoyer des messages dans les fils
 * Intégrer des liens
+* Joindre des fichiers
+* Voir les anciens messages
 * Ajouter des réactions
 * Utiliser des émojis externes
 
 Vérifiez que Crownicles dispose de ces permissions dans le salon dans lequel vous tentez de l'utiliser.
 
-Si les permissions sont correctes pour le salon où vous avez fait la commande, alors n'hésitez pas a demander de l'aide sur [le serveur officiel](https://discord.com/invite/aJhQy4AtAA).
+Si les permissions sont correctes pour le salon où vous avez fait la commande, alors n'hésitez pas à demander de l'aide sur [le serveur officiel](https://discord.com/invite/aJhQy4AtAA).
 
 ### **Est-il possible de rajouter le bot sur mon serveur ?**
 

@@ -6,7 +6,7 @@ description: >-
 
 # Îles mystérieuses
 
-Les monstres sont répartis sur 3 îles : l'île volcanique, l'île de glace et île océanique. Chaque île possède un ou deux boss finaux qu'il est possible de vaincre. Ce sont les véritables défis de ces aventures !
+Les monstres sont répartis sur 3 îles : l'île volcanique, l'île de glace et l'île océanique. Chaque île possède un ou deux boss finaux qu'il est possible de vaincre. Ce sont les véritables défis de ces aventures !
 
 <figure><picture><source srcset="../.gitbook/assets/ArchivisteBoss_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/ArchivisteBoss_clair.png" alt="Liste des boss finaux par l&#x27;archiviste : Titan, Seigneur des glaces, Reine des glaces, Léviathan, Kraken"></picture><figcaption><p>Liste des boss finaux dans les archives des îles des joueurs</p></figcaption></figure>
 
@@ -16,12 +16,12 @@ Les monstres sont répartis sur 3 îles : l'île volcanique, l'île de glace et 
 
 ## Comment y aller ?
 
-Ces îles mystérieuses peuvent être rejointes au travers d'un [mini-évènement](mini-evenements.md) à partir du niveau 20.
+Ces îles mystérieuses peuvent être rejointes au travers d'un [mini-évènement](mini-evenements.md) à partir du niveau 20, à condition d'appartenir à une guilde.
 
 <figure><picture><source srcset="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 190520.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Capture d’écran 2025-06-23 084026.png" alt="Mini-évent permettant d&#x27;aller sur l&#x27;île"></picture><figcaption><p>On dirait que quelqu'un est sur le point de partir…</p></figcaption></figure>
 
 {% hint style="success" %}
-Si un membre de votre guilde est déjà sur un bateau, il vous suffit de faire `/rejoindrebateau` pour le rejoindre !
+Si un membre de votre guilde est déjà sur un bateau, il vous suffit de faire `/rejoindrebateau` pour le rejoindre ! Les conditions et le prix sont les mêmes que pour le [mini-évènement](mini-evenements.md).
 {% endhint %}
 
 Sur ces îles, le jeu se déroule comme des trajets normaux, à la différence que le temps y passe plus vite : un mini-évènement est disponible toutes les 18s environ et les trajets entre les lieux durent 4min.
@@ -41,9 +41,9 @@ Vous pouvez quitter l'île à la fin de chaque combat si vous sentez que vous ne
 {% hint style="info" %}
 Si vous choisissez de vous rendre sur l'île avec des membres de votre guilde, le bonus "allié.s" sera activé.&#x20;
 
-Ce bonus réduira les malus rencontrés lors des mini-évènements. Il est actif lors qu'un membre descend du bateau et jusqu'à une heure après son départ de l'île.&#x20;
+Ce bonus réduira les malus rencontrés lors des mini-évènements. Il est actif lorsqu'un membre descend du bateau et jusqu'à une heure après son départ de l'île.&#x20;
 
-Pour connaître le nombre d'alliés présents sur l'île, utilisez la commande /guilde et consultez la section des informations sous la liste des membres de la guilde. Le nombre d'alliés sur l'île est indiqué dans la ligne "Nombre d'alliés sur l'île mystérieuse".&#x20;
+Pour connaître le nombre d'alliés présents sur l'île, utilisez la commande `/guilde` et consultez la section des informations sous la liste des membres de la guilde. Le nombre d'alliés sur l'île est indiqué dans la ligne "Nombre d'alliés sur l'île mystérieuse".&#x20;
 
 Vous pouvez également identifier les alliés présents grâce à l'émoji :handshake: affiché à côté de leur pseudo.
 {% endhint %}
@@ -68,13 +68,17 @@ Pendant le combat, si vous êtes plusieurs dans votre guilde à être sur l'île
 Si vous perdez face à un des monstres ci-dessous, vous quitterez instantanément l'île et serez déposé vers un lieu aléatoire avec l'altération :confounded:. De plus, vous perdez de l'argent :moneybag: et des points de guilde (si vous appartenez à une guilde). Si vous n'avez pas de guilde, vous perdez le double d'argent.
 {% endhint %}
 
+{% hint style="info" %}
+Dans les tableaux ci-dessous, « Niveau 50+ » désigne le niveau du monstre : il ne connaît cette attaque qu'à partir de ce niveau.
+{% endhint %}
+
 ## Liste des monstres de l'île volcanique :
 
 <figure><img src="../.gitbook/assets/ilevolca.jpeg" alt="Île volcanique "><figcaption><p>Il y a une odeur de cendres dans l'air !</p></figcaption></figure>
 
 ### Forêt de la pénombre
 
-Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
+Ici, vous affrontez aléatoirement l'un de ces 2 monstres :
 
 **Monstre : Troll de la forêt**
 
@@ -98,7 +102,7 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
 | :performing\_arts:Attaque mimique magique | <p>Niveau 60+ uniquement. </p><p>Fonctionne comme une <a href="../notions-principale/combats.md#detail-des-differentes-attaques">attaque simple</a> en temps normal sauf si l'adversaire lance une attaque magique, celle-ci se verra répliquer.</p> | 3                       |
 | :test\_tube:Attaque empoisonnée           | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                                                                                                                         | 3                       |
-| :farmer:Attaque tir de boue               | Lance de la boue sur l'adversaire qui le rend sale et augmente de 5% son attaque, l'altération a 20% de chances de disparaître à chaque tour.                                                                                                        | 5                       |
+| :farmer:Attaque tir de boue               | Lance de la boue sur l'adversaire qui le rend sale et augmente de 5% son attaque, l'altération a 20% de chances de disparaître à chaque tour, une fois les 3 premiers passés.                                                                                                        | 5                       |
 | :amphora: Attaque boue brûlante           | Attaque puissante si l'adversaire est sali ! Sinon dégâts classiques.                                                                                                                                                                                | 9                       |
 
 ### Mine brumeuse
@@ -121,13 +125,13 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 
 **Monstre : Squelette**
 
-> Un squelette étrange, il semble être un ancien guerrier. Il paraît faible mais est en réalité très dangereux et nombreux sont ceux qui se sont laissés surprendre.
+> Un squelette étrange, il semble être un ancien guerrier. Il paraît faible mais est en réalité très dangereux et nombreux sont ceux qui se sont laissé surprendre.
 
 **Attaques**:
 
 | Nom de l'attaque                             | Description                                                                                                                      | Consommation en souffle |
 | -------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| :bone:Frappe osseuse                         | Une attaque au dégâts modérés                                                                                                    | 2                       |
+| :bone:Frappe osseuse                         | Une attaque aux dégâts modérés                                                                                                    | 2                       |
 | :bone:Cuirasse osseuse                       | Peut affaiblir son adversaire en plus de ses dégâts.                                                                             | 6                       |
 | :bed: Repos                                  | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                     | 0                       |
 | :smiling\_imp: Sortilège mortel              | <p>Niveau 50+ uniquement. </p><p>Maudit son adversaire</p>                                                                       | 6                       |
@@ -135,7 +139,7 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 
 ### Chemin escarpé
 
-**Monstre : Golem de roche**
+**Monstre : Golem de pierre**
 
 > Un immense golem de roche. Animé par le désir d'écraser tout ce qui s'en approche. Il est très lent, mais ses attaques sont dévastatrices.
 
@@ -181,7 +185,7 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 | :face\_in\_clouds:Discrétion     | Niveau 40+ uniquement. Se cache afin de doubler les dégâts de la prochaine attaque.                                                                      | 6                       |
 | 🌕Hurlement                      | Améliore aléatoirement l'attaque, la défense ou la vitesse.                                                                                              | 1                       |
 | :feet:Attaque griffe             | Un violent coup de griffe. Échoue plus souvent face à un adversaire plus rapide.                                                                         | 2                       |
-| :wolf:Appel à la meute           | Niveau 80+ uniquement. Il appelle sa meute à l'aide. La première attaque fait de faible dégâts et les suivantes sont renforcés par la force de la meute. | 9                       |
+| :wolf:Appel à la meute           | Niveau 80+ uniquement. Il appelle sa meute à l'aide. La première attaque fait de faibles dégâts et les suivantes sont renforcées par la force de la meute. | 9                       |
 
 ### Caverne de cristal
 
@@ -207,13 +211,13 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------- |
 | :tooth:Attaque morsure puissante | Une morsure qui applique l'altération saignement.                                                                      | 6                       |
 | :foot:Attaque impact             | Le lanceur se jette sur l'adversaire, lui réduisant sa vitesse.                                                        | 6                       |
-| 🐊Attaque coup de queue          | Un puissante coup de queue qui peut étourdir.                                                                          | 2                       |
+| 🐊Attaque coup de queue          | Un puissant coup de queue qui peut étourdir.                                                                          | 2                       |
 | 🥋 Attaque projection            | Niveau 40+. Projette l'adversaire s'il utilise une attaque physique. Peut étourdir l'adversaire.                       | 6                       |
 | :face\_in\_clouds:Embuscade      | Niveau 80+. Annule les dégâts de la prochaine attaque du joueur tout en augmentant les dégâts de sa prochaine attaque. | 0                       |
 
 ### Village dévasté&#x20;
 
-#### Monstre : Yuki Onna
+#### Monstre : Yuki-Onna
 
 > Une femme esprit des neiges. Elle est très belle mais aussi très dangereuse. Elle peut geler ses proies d'un simple regard et les faire disparaître dans la neige.
 
@@ -223,7 +227,7 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 | :dash:Attaque vol de souffle      | Niveau 50+. Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                         | 1                       |
 | ❄️ Attaque séduction glaciale     | Niveau 110+. Peut geler ou rendre confus l'adversaire en plus de lui infliger des dégâts.                                                        | 5                       |
 | 💋Attaque baiser gelé             | Si l'adversaire est gelé, les dégâts sont fortement réduits.                                                                                     | 4                       |
-| :ghost:Attaque revanche spectrale | Semblable à [l'attaque riposte](../notions-principale/combats.md#detail-des-differentes-attaques).Échoue si l'attaque précédente était magique.  | 8                       |
+| :ghost:Attaque revanche spectrale | Semblable à [l'attaque riposte](../notions-principale/combats.md#detail-des-differentes-attaques). Échoue si l'attaque précédente était magique.  | 8                       |
 
 ### Portes sacrées
 
@@ -233,11 +237,11 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 
 | Nom de l'attaque                      | Description                                                                                                                                                       | Consommation de souffle |
 | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| :pray:Attaque divine                  | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                                      | 9                       |
+| :pray:Attaque divine                  | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                                      | 8                       |
 | :axe:Attaque tranchante               | Peut réduire la vitesse de son adversaire                                                                                                                         | 6                       |
 | :bed:Repos                            | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                                      | 0                       |
 | :sunny:Attaque rayon radieux explosif | Charge son attaque pendant 2 tours et inflige de gros dégâts au troisième tour pouvant brûler ou aveugler.                                                        | 8                       |
-| :hammer:Attaque marteau sismique      | Niveau 50+. Le lanceur frappe le sol avec une force titanesque, infligeant de lourds dégâts.Il est possible d'esquiver les séismes à l'aide d'un familier volant. | 9                       |
+| :hammer:Attaque marteau sismique      | Niveau 50+. Le lanceur frappe le sol avec une force titanesque, infligeant de lourds dégâts. Il est possible d'esquiver les séismes à l'aide d'un familier volant. | 9                       |
 
 ### Pic enneigé&#x20;
 
@@ -251,7 +255,7 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 | :dragon:Attaque souffle glacial | Libère un vent glacé qui inflige des dégâts à l'adversaire et a une chance de le geler.                                                   | 13                      |
 | 🌨️ Attaque rage de blizzard    | Peut geler, ralentir et réduire la défense de l'adversaire. Utilisable une fois par combat.                                               | 10                      |
 | 🦅Attaque plongée aérienne      | Niveau 80+. Il fond sur son adversaire depuis les airs. Échoue si l'attaque précédente est une attaque à distance.                        | 8                       |
-| 🧊Attaque armure cristalline    | Niveau 50+. Utilise le bouclier de l'adversaire pour attaquer. Réussit uniquement si l'attaque précédente de son adversaire est physique. | 3                       |
+| 🧊Attaque armure cristalline    | Niveau 50+. Le lanceur utilise sa propre armure pour attaquer. Réussit uniquement si l'attaque précédente de son adversaire est physique. | 3                       |
 
 ### Nid glacé
 
@@ -261,9 +265,9 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 
 | Nom de l'attaque                | Description                                                                                                                                  | Consommation en souffle |
 | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| 🐊Attaque coup de queue         | Un puissante coup de queue qui peut étourdir.                                                                                                | 2                       |
-| 🤍Étreinte de glace             | Niveau 70+. Fait des dégâts et peut vous geler. Cette étreinte se prolongera si vous ne vous ne vous défendez pas avec une attaque physique. | 7                       |
-| 🧊Attaque armure cristalline    | Utilise le bouclier de l'adversaire pour attaquer. Réussit uniquement si l'attaque précédente de son adversaire est physique.                | 3                       |
+| 🐊Attaque coup de queue         | Un puissant coup de queue qui peut étourdir.                                                                                                | 2                       |
+| 🤍Étreinte polaire             | Niveau 70+. Fait des dégâts et peut vous geler. Cette étreinte se prolongera si vous ne vous défendez pas avec une attaque physique. | 7                       |
+| 🧊Attaque armure cristalline    | Le lanceur utilise sa propre armure pour attaquer. Réussit uniquement si l'attaque précédente de son adversaire est physique.                | 3                       |
 | 🐉Attaque souffle glacial       | Libère un vent glacé qui inflige des dégâts à l'adversaire et a une chance de le geler.                                                      | 13                      |
 | 💥Attaque effondrement glacial  | Niveau 50+.  Une chute de stalactites qui peut être esquivée par anticipation en faisant une attaque physique.                               | 9                       |
 
@@ -282,7 +286,7 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 | :shell:Repli                    | Se retire dans sa carapace, amortissant la moitié des dégâts de la prochaine attaque de l'adversaire | 5                       |
 | :earth\_americas:Séisme         | Une attaque fortement basée sur la défense de l'adversaire.                                          | 10                      |
 | :sweat\_drops:Attaque jet d'eau | Une attaque simple mais efficace qui peut tremper l'adversaire, réduisant sa vitesse et sa défense   | 4                       |
-| :bricks:Solidification          | Si la prochaine attaque de l'adversaire est physique,une partie des dégâts seront renvoyés           | 3                       |
+| :bricks:Solidification          | Si la prochaine attaque de l'adversaire est physique, une partie des dégâts sera renvoyée           | 3                       |
 | :anger:Colère                   | Augmente son attaque de 100%, en dépit de 75% de sa défense.                                         | 1                       |
 
 ### Caverne maritime
@@ -291,10 +295,10 @@ Ici, vous affrontez aléatoirement l'un des ces 2 monstres :
 
 > Une entité dotée d'une vivacité de prédateur, capable de surgir de nulle part pour tendre des embuscades mortelles. Son souffle glacial gèle ses adversaires sur place, tandis que ses puissants jets d'eau et ses raz-de-marée dévastateurs ne laissent aucun répit. Elle peut même puiser dans les flots pour soigner ses blessures.
 
-<table><thead><tr><th>Nom de l'attaque</th><th width="249">Description</th><th>Consommation en souffle</th></tr></thead><tbody><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f409">🐉</span>Attaque souffle glacial</td><td>Niveau 50+ uniquement. Libère un vent glacé qui inflige des dégâts à l'adversaire et a une chance de le geler.</td><td>13</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f518">🔘</span>Attaque rafale aqueuse</td><td>Une attaque puissante qui peut submerger son adversaire, ce qui lui réduit sa vitesse et son souffle.</td><td>6</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f3c4">🏄</span>Esquive aquatique</td><td>Si l'adversaire vient d'utiliser une attaque à distance, elle ne fait aucun dégât mais ralentit. Sinon, elle inflige des dégâts modérés.</td><td>4</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f30a">🌊</span>Attaque raz-de-marée</td><td>Niveau 50+ uniquement.   Une attaque qui peut submerger son adversaire, ce qui lui réduit sa vitesse et son souffle.</td><td>9</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1fae7">🫧</span>Soin hydraulique</td><td>Fait appel aux courants marins pour récupérer de l'énergie.</td><td>5</td></tr></tbody></table>
+<table><thead><tr><th>Nom de l'attaque</th><th width="249">Description</th><th>Consommation en souffle</th></tr></thead><tbody><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f409">🐉</span>Attaque souffle glacial</td><td>Niveau 50+ uniquement. Libère un vent glacé qui inflige des dégâts à l'adversaire et a une chance de le geler.</td><td>13</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f518">🔘</span>Attaque rafale aqueuse</td><td>Une attaque puissante qui peut submerger son adversaire, ce qui lui réduit sa vitesse et son souffle.</td><td>10</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f3c4">🏄</span>Esquive aquatique</td><td>Si l'adversaire vient d'utiliser une attaque à distance, elle ne fait aucun dégât mais ralentit. Sinon, elle inflige des dégâts modérés.</td><td>4</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f30a">🌊</span>Attaque raz-de-marée</td><td>Niveau 50+ uniquement.   Une attaque qui peut submerger son adversaire, ce qui lui réduit sa vitesse et son souffle.</td><td>9</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1fae7">🫧</span>Soin hydraulique</td><td>Fait appel aux courants marins pour récupérer de l'énergie.</td><td>5</td></tr></tbody></table>
 
 {% hint style="info" %}
-Après ce combat, deux chemins s'offre à vous : la Crique du Revenant ou la Cave des Murmures.
+Après ce combat, deux chemins s'offrent à vous : la Crique du Revenant ou la Cave des Murmures.
 {% endhint %}
 
 ### Crique du Revenant
@@ -306,10 +310,10 @@ Après ce combat, deux chemins s'offre à vous : la Crique du Revenant ou la Cav
 | Nom de l'attaque                | Description                                                                                                                                                             | Consommation en souffle |
 | ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
 | :dash: Attaque vol de souffle   | Voir la page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)                                                                            | 1                       |
-| :black\_bird: Volée Funeste     | Niveau 100+ uniquement. Utilisable qu'une seule fois mais fait des gros dégâts.                                                                                         | 25                      |
+| :black\_bird: Volée Funeste     | Niveau 100+ uniquement. Utilisable une seule fois mais fait de gros dégâts.                                                                                         | 25                      |
 | :trident: Malédiction de la mer | Fonctionne comme Malédiction (voir page des [combats](../notions-principale/combats.md#detail-des-differentes-attaques)).                                               | 5                       |
 | :pirate\_flag: Mutinerie        | Niveau 80+ uniquement. L'équipage se rebelle faisant des dégâts au Capitaine Crow et à son adversaire.                                                                  | 9                       |
-| :ghost:Revanche spectrale       | Semblable à [l'attaque riposte](https://guide.crownicles.com/notions-principale/combats#detail-des-differentes-attaques). Échoue si l'attaque précédente était magique. | 8                       |
+| :ghost:Revanche spectrale       | Niveau 50+ uniquement. Semblable à [l'attaque riposte](../notions-principale/combats.md#detail-des-differentes-attaques). Échoue si l'attaque précédente était magique. | 8                       |
 
 ### Ravin des Abysses
 
@@ -319,10 +323,10 @@ Après ce combat, deux chemins s'offre à vous : la Crique du Revenant ou la Cav
 
 | Nom de l'attaque                      | Description                                                                                                                                                                                                                                               | Consommation en souffle |
 | ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| :zap:Foudre céleste                   | Une attaque qui paralyse son adversaire. Ses dégâts sont plus élevés si l'adversaire possède des équipements métalliques. Si ce dernier est de classe paladin (ou équivalent), il subira moins de dégâts de cette attaque et ne pourra pas être paralysé. | 9                       |
+| :zap:Foudre céleste                   | Une attaque qui peut paralyser son adversaire. Ses dégâts sont plus élevés si l'adversaire possède des équipements métalliques. Si ce dernier est de classe paladin (ou équivalent), il subira moins de dégâts de cette attaque et ne pourra pas être paralysé. | 9                       |
 | :tooth: Crocs acérés                  | Une attaque qui peut faire saigner son adversaire.                                                                                                                                                                                                        | 9                       |
 | :shark: Faim sépulcrale               | Niveau 80+ uniquement. Une attaque qui peut affaiblir et faire plus de dégâts à son adversaire en fonction de son énergie.                                                                                                                                | 10                      |
-| :thunder\_cloud\_rain: Attaque Déluge | Niveau 115+ uniquement. Une attaque qui maudit son adversaire après 2 tours de chargement.                                                                                                                                                                | 30                      |
+| :thunder\_cloud\_rain: Attaque Déluge | Niveau 115+ uniquement. Une attaque qui maudit son adversaire après 1 tour de chargement.                                                                                                                                                                | 30                      |
 | :cyclone: Maelström                   | Niveau 95+ uniquement. Une puissante attaque qui submerge son adversaire après 2 tours de chargement.                                                                                                                                                     | 25                      |
 | :new\_moon: Aura abyssale             | Applique l'altération "tétanisé" qui réduit toutes les statistiques de combat de son adversaire pendant au maximum 3 tours tout en augmentant ses  propres dégâts.                                                                                        | 10                      |
 
@@ -332,7 +336,7 @@ Après ce combat, deux chemins s'offre à vous : la Crique du Revenant ou la Cav
 
 > Mi-femme mi-poisson, cette créature enchanteresse attire ses proies par son chant envoûtant avant de les achever d'un baiser glacé. Son cri strident résonne comme un appel des profondeurs, et sa séduction glaciale paralyse même les plus braves. Rares sont ceux qui ne finissent par succomber à la tentation qu'elle incarne.
 
-<table><thead><tr><th width="202">Nom de l'attaque</th><th>Description</th><th>Consommation en souffle</th></tr></thead><tbody><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f3b6">🎶</span>Chant de la mer</td><td>Niveau 50+. Entonne un chant qui  peut endormir ou étourdir son adversaire.</td><td>3</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f5e3">🗣️</span>Attaque cri infernal</td><td>Un cri si puissant qu'en plus de ses dégâts, il peut paralyser son adversaire.</td><td>4</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f48b">💋</span>Baiser gelé </td><td>Si l'adversaire est gelé, les dégâts sont fortement réduits.</td><td>4</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="2744">❄️</span>Attaque séduction glaciale</td><td>Niveau 85+. Inflige des dégâts et peut geler ou rendre confus son adversaire.</td><td>5</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4f2">📲</span>Attaque appel de la mer</td><td>Niveau 60+. Appelle des alliés qui s'acharneront sur l'adversaire pour le reste du combat. Utilisable une seule fois.</td><td>20</td></tr></tbody></table>
+<table><thead><tr><th width="202">Nom de l'attaque</th><th>Description</th><th>Consommation en souffle</th></tr></thead><tbody><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f3b6">🎶</span>Chant de la mer</td><td>Niveau 50+. Entonne un chant qui peut endormir ou rendre confus son adversaire.</td><td>3</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f5e3">🗣️</span>Attaque cri infernal</td><td>Un cri si puissant qu'en plus de ses dégâts, il peut paralyser son adversaire.</td><td>4</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f48b">💋</span>Baiser gelé </td><td>Si l'adversaire est gelé, les dégâts sont fortement réduits.</td><td>4</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="2744">❄️</span>Attaque séduction glaciale</td><td>Niveau 85+. Inflige des dégâts et peut geler ou rendre confus son adversaire.</td><td>5</td></tr><tr><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4f2">📲</span>Attaque appel de la mer</td><td>Niveau 60+. Appelle des alliés qui s'acharneront sur l'adversaire pour le reste du combat.</td><td>20</td></tr></tbody></table>
 
 ### Gouffre des Profondeurs
 
@@ -342,11 +346,11 @@ Après ce combat, deux chemins s'offre à vous : la Crique du Revenant ou la Cav
 
 | Nom de l'attaque                | Description                                                                                                                                     | Consommation en souffle |
 | ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| :pen\_ballpoint:Jet d'encre     | Niveau 50+. Applique l'altération "corrosion" à son adversaire augmentant ses statistiques tout en faisant des dégâts sur la durée ou "aveuglé. | 6                       |
-| :octopus:Bouclier tentacule     | Renvoie les dégâts à distance.                                                                                                                  | 8                       |
+| :pen\_ballpoint:Jet d'encre     | Niveau 50+. Applique l'altération "corrosion" à son adversaire augmentant ses statistiques tout en faisant des dégâts sur la durée, ou "aveuglé". | 6                       |
+| :octopus:Bouclier tentacule     | Renvoie une partie des dégâts à distance.                                                                                                                  | 8                       |
 | :knot:Attaque coup de tentacule | Peut étourdir son adversaire.                                                                                                                   | 5                       |
 | :cyclone:Maelström              | Niveau 95+. Une puissante attaque qui submerge son adversaire après 2 tours de chargement.                                                      | 25                      |
-| :curly\_loop:Noyade             | Niveau 50+. Réduit le souffle de son adversaire si celui-ci n'en a pas en réserve.                                                              | 7                       |
+| :curly\_loop:Noyade             | Niveau 50+. Inflige des dégâts à son adversaire s'il manque de souffle. S'il en a assez en réserve (au moins 70% de son maximum), il en perd seulement un peu.                                                              | 7                       |
 
 ## Mini-évènements
 
@@ -372,10 +376,10 @@ Comme son nom l'indique, il vous permet de récupérer un peu d'énergie.
 
 **rareté : 6**
 
-Durant votre expédition sur l'île, certaines péripéties peuvent survenir, et vous (ainsi que votre guilde si vous en avez une) tentez de surmonter ces catastrophes. Ces mini-évènements ont des issues dépendantes de votre appartenance à une guilde. Ils peuvent ne rien faire, apporter un gain (points de guilde, expérience...) ou vous faire perdre de l'énergie, de l'argent ou de la vie.
+Durant votre expédition sur l'île, certaines péripéties peuvent survenir, et vous (ainsi que votre guilde si vous en avez une) tentez de surmonter ces catastrophes. Ces mini-évènements ont des issues dépendantes de votre appartenance à une guilde. Ils peuvent ne rien faire, apporter un gain (points de guilde, expérience...) ou vous faire perdre de l'argent ou de la vie.
 
 {% hint style="warning" %}
-Les gains ne sont récoltés que si vous appartenez à une guilde. Si vous êtes du genre solitaire, vous ne gagnerez rien, même si l'issue est positive !
+Si vous appartenez à une guilde, c'est elle qui récolte les gains (expérience ou points de guilde). Si vous êtes du genre solitaire, vous gagnerez seulement un peu d'expérience.
 {% endhint %}
 
 <figure><picture><source srcset="../.gitbook/assets/Capture d&#x27;écran 2025-06-19 180113.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Screenshot_20250618-090821.png" alt="Perte d&#x27;énergie suite à un mini-évent sur l&#x27;ile"></picture><figcaption><p>Exemple de péripétie</p></figcaption></figure>
@@ -400,11 +404,11 @@ _La plupart des choix dépendent aussi de la puissance de l’animal adverse. G�
 
 🤛 **Attaquer à gauche / 🤜 Attaquer à droite :** fonctionne mieux si vous attaquez du bon côté (1/10 des joueurs sont gauchers)&#x20;
 
-🥩 **Distraire la bête avec de la viande :** dépend du régime de l’animal sauvage et de votre stock de viande 🥩&#x20;
+🥩 **Distraire la bête avec de la viande :** dépend du régime de l’animal sauvage et du stock de viande de votre guilde 🥩&#x20;
 
-🥕 **Distraire la bête avec un légume :** dépend du régime de l’animal sauvage et de votre stock de salades 🥬&#x20;
+🥕 **Distraire la bête avec un légume :** dépend du régime de l’animal sauvage et du stock de salades de votre guilde 🥬&#x20;
 
-😱 **Crier :** fonctionne légèrement mieux si l’animal adverse est une femelle&#x20;
+😱 **Crier :** fonctionne légèrement mieux si l’animal adverse est un mâle&#x20;
 
 👊 **Coup de poing :** dépend de l’attaque 🗡️&#x20;
 
@@ -420,9 +424,9 @@ _La plupart des choix dépendent aussi de la puissance de l’animal adverse. G�
 
 💀 **Faire le mort :** fonctionne mieux si la vie ❤️ du joueur est faible&#x20;
 
-😤 **Provoquer la bête :** fonctionne mieux si le joueur possède une forte attaque par rapport à un bas niveau ou s’il possède l’arme « 🤬 insultes »&#x20;
+😤 **Provoquer la bête :** fonctionne mieux si le joueur possède une forte attaque par rapport à un bas niveau ou s’il possède l’arme « 🤬 Injures »&#x20;
 
-🙏 **Prier dieu :** dépend du nombre d’objets sacrés dans l’inventaire du joueur
+🙏 **Prier dieu :** dépend du nombre d’objets sacrés dans l’inventaire du joueur et de sa classe
 
 🐕 **Faire appel à votre familier :** dépend de la force, du régime et du moral du familier du joueur&#x20;
 
@@ -440,7 +444,7 @@ _La plupart des choix dépendent aussi de la puissance de l’animal adverse. G�
 
 :triangular\_flag\_on\_post:**Brandir l'étendard de guilde :** Dépend du niveau de la guilde
 
-:stew: **Faire sentir l'une de vos soupes :** fort chance de succès si votre entrepôt de guilde contient une soupe sinon échec assuré
+:stew: **Faire sentir l'une de vos soupes :** forte chance de succès si votre entrepôt de guilde contient une soupe ultime, sinon échec assuré
 
 :dagger: **Approche furtive :** dépend de la vitesse et de la classe
 
@@ -470,7 +474,7 @@ Malgré sa rareté de 1, il est le seul mini-événement disponible sur le traje
 
 ## Classement des guildes
 
-Au fil de votre progression, les joueurs gagnent des points de guilde :mirror\_ball: après chaque victoire face à un monstre (et en perdent après une défaite) ou lors de mini-évènements sur l'île. Ces points permettent de faire progresser sa guilde parmi un classement visible avec la commande `/classement guildes`.
+Au fil de leur progression, les joueurs gagnent des points de guilde :mirror\_ball: après chaque victoire face à un monstre (et en perdent après une défaite) ou lors de mini-évènements sur l'île. Ces points permettent de faire progresser sa guilde parmi un classement visible avec la commande `/classement guilde`.
 
 &#x20;&#x20;
 
@@ -478,12 +482,12 @@ Au fil de votre progression, les joueurs gagnent des points de guilde :mirror\_b
 
 ## L'archiviste des îles
 
-Situé au Château du Roi, cet archiviste répertorie tous les exploits des aventuriers vainqueurs de boss finaux, Il est divisé en 2 parties :&#x20;
+Situé au Château du Roi, cet archiviste répertorie tous les exploits des aventuriers vainqueurs de boss finaux. Il est divisé en 2 parties :&#x20;
 
-* les exploits personnels, où est répertorié la meilleure performance du joueur face à chaque boss final ainsi que sa date.
+* les exploits personnels, où est répertoriée la meilleure performance du joueur face à chaque boss final ainsi que sa date.
 
 <figure><picture><source srcset="../.gitbook/assets/ArchivisteSolo_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/ArchivisteSolo_clair.png" alt=""></picture><figcaption><p>Le meilleur Titan de Magma vaincu par Procion. Il était <span data-gb-custom-inline data-tag="emoji" data-code="1f9d9">🧙</span>mage mystique</p></figcaption></figure>
 
 * Un classement des meilleurs boss vaincus, selon la classe. Il est réservé aux classes du 5e palier, au niveau 80 et plus.&#x20;
 
-<figure><picture><source srcset="../.gitbook/assets/ArchivisteTotal_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/ArchivisteTotal_clair.png" alt="Classement des meilleures Reines des glaces vaincue en chevalier valeureux"></picture><figcaption><p>Classement des 10 meilleurs adversaires de la Reine des glace en <span data-gb-custom-inline data-tag="emoji" data-code="1f93a">🤺</span> Chevalier valeureux</p></figcaption></figure>
+<figure><picture><source srcset="../.gitbook/assets/ArchivisteTotal_sombre.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/ArchivisteTotal_clair.png" alt="Classement des meilleures Reines des glaces vaincue en chevalier valeureux"></picture><figcaption><p>Classement des 10 meilleurs adversaires de la Reine des glaces en <span data-gb-custom-inline data-tag="emoji" data-code="1f93a">🤺</span> Chevalier valeureux</p></figcaption></figure>
