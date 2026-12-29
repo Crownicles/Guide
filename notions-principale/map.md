@@ -1,3 +1,9 @@
+---
+description: >-
+  The world map of Crownicles and a description of its places, from the King's
+  Castle to the Howling Woods. See your position with /map.
+---
+
 # Map and destinations
 
 The world map of Crownicles helps players find their way between the different places of the game. You can display it directly in the game with the `/map` command. You will also get your position and a description of the place you are travelling to.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How to get, feed, nickname and sell a pet in Crownicles, with the list of
+  all pets by rarity, from common to mythical, and their powers in fights.
+---
+
 # Pets
 
 Since version [2.1.2](https://history.crownicles.com/crownicles-v2/2.1.2) of Crownicles, you can have one or more **pets**.

@@ -1,4 +1,7 @@
 ---
+description: >-
+  The list of Crownicles equipment: weapons, armors, objects and potions, with
+  their rarity levels, their power and how to obtain them.
 tags:
   - outdated-images
 ---

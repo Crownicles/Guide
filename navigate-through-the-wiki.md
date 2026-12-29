@@ -1,3 +1,9 @@
+---
+description: >-
+  What the tags at the top of the Crownicles guide pages mean: old bot images,
+  and content that is lightly or heavily outdated.
+---
+
 # Navigate through the Wiki
 
 When reading this wiki, you may encounter tags at the top of the page, here are their meanings

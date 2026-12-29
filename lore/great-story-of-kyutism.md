@@ -1,3 +1,9 @@
+---
+description: >-
+  Kyutism, the religion of the Crownicles universe: its followers, the Kyuran,
+  the Genesis, the Trinity and the story of the Order of Three.
+---
+
 # Great story of Kyutism
 
 ### Kyutism in general :

@@ -1,3 +1,9 @@
+---
+description: >-
+  Scared, starving, frozen, asleep: the list of state alterations in
+  Crownicles, how long each one lasts and the ways to cure them faster.
+---
+
 # State alteration
 
 A player's state alteration defines their current situation. Some of them prevent the player from doing certain actions in the game.

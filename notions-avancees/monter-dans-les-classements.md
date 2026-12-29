@@ -1,3 +1,9 @@
+---
+description: >-
+  Check the Crownicles leaderboard with the /top score command: its options,
+  how to open a specific page and rankings over a given period.
+---
+
 # Rank up
 
 ## The `/top score` command

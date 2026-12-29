@@ -1,3 +1,9 @@
+---
+description: >-
+  The Oracle's blessings in Crownicles: how the treasury triggers them, and
+  the list of the benefits they grant to every player.
+---
+
 # Blessings
 
 When the Oracle’s treasury is full, a blessing is triggered, granting a benefit to all players, whether or not they have contributed. The list is as follows:

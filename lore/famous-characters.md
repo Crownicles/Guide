@@ -1,3 +1,9 @@
+---
+description: >-
+  Duke Benatis, Xetrix and the others: who are the famous characters you will
+  meet again and again during the events of Crownicles.
+---
+
 # Famous characters
 
 During your journey, you will certainly encounter characters whose names are often mentioned throughout the various events you will face. Here's the list :

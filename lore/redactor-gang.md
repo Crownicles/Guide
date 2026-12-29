@@ -1,3 +1,9 @@
+---
+description: >-
+  The Redactor Gang, the team that wrote, translated and added the events of
+  the bot: what it did and the list of its main creators.
+---
+
 # Redactor Gang
 
 The Redactor Gang, often called RG, was a team that managed the bot's redaction, translation, and addition of events to the bot.

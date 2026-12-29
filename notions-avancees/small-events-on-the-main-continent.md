@@ -1,4 +1,7 @@
 ---
+description: >-
+  The list of small events on the main continent of Crownicles, how often they
+  happen and what they do: wandering shop, lottery, witch and more.
 tags:
   - outdated-images
 ---

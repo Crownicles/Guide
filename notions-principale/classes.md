@@ -1,3 +1,9 @@
+---
+description: >-
+  Every class in Crownicles, available from level 4: the 5 ranks, their
+  statistics and some advice to choose the right one for your character.
+---
+
 # Classes
 
 Since version [**2.1.0**](https://history.crownicles.com/crownicles-v2/2.1.0) of Crownicles, you can choose a class for your character once you have reached **level 4**. The default class for every player is **Recruit**.

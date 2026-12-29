@@ -1,3 +1,9 @@
+---
+description: >-
+  The leagues of Crownicles: the glory required for each one, how a season
+  works and the rewards you earn by fighting other players.
+---
+
 # Leagues
 
 Leagues establish a precise ranking of the kingdom's fighters: you'll shift between leagues as you gain or lose a certain number of glory points.

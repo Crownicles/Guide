@@ -1,3 +1,9 @@
+---
+description: >-
+  Campaign missions, the King's Challenge and quests: how missions work in
+  Crownicles, and how to earn experience and gems, then spend them.
+---
+
 # Missions
 
 Missions are goals to complete in order to earn experience and gems. To check your ongoing missions, use the `/missions` command.

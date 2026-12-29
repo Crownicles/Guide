@@ -1,3 +1,9 @@
+---
+description: >-
+  Write or translate the Crownicles guide on GitBook: join the Discord server,
+  ask for the Wiki role and get access to the wiki channel.
+---
+
 # Writing / Translation of the guide
 
 We use [GitBook ](https://github.com/DraftBot-A-Discord-Adventure/DraftBot)exclusively for writing the guide (pull requests to the guide’s GitHub repository will not be considered).

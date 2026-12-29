@@ -1,4 +1,7 @@
 ---
+description: >-
+  The /report command is the core of Crownicles: events, small events,
+  choosing a destination and tokens, and everything a report can show you.
 tags:
   - outdated-images
 ---

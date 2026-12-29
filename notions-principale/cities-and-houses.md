@@ -1,3 +1,9 @@
+---
+description: >-
+  The cities of Crownicles and their services, upgrading your house,
+  gardening, cooking and apartments: everything you need to settle down.
+---
+
 # Cities and houses
 
 ## Cities

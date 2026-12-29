@@ -1,4 +1,7 @@
 ---
+description: >-
+  Show, equip and manage the items in your Crownicles inventory: how it is
+  organized and which commands let you interact with your items.
 tags:
   - outdated-images
 ---

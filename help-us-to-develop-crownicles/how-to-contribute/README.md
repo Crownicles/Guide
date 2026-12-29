@@ -1,3 +1,9 @@
+---
+description: >-
+  Help Crownicles grow: how to contribute to this open-source Discord game by
+  writing or translating its player guide with the team.
+---
+
 # How to contribute ?
 
 We are always on the lookout for people who would like to get involved and help us develop the bot and/or its guide. All contributions are welcome!

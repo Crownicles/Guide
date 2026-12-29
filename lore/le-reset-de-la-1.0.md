@@ -1,3 +1,9 @@
+---
+description: >-
+  The reset of version 1.0, on April 24, 2019: commands added and deleted, a
+  new profile system, badges and every player starting over.
+---
+
 # The 1.0 reset
 
 On April 24, 2019, the bot has been updated to version 1.0.0 after a big update. It is mostly called the "reset". It brought many new systems, and the bot has been quite completely rewritten.&#x20;
