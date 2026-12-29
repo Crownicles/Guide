@@ -1,3 +1,9 @@
+---
+description: >-
+  Change the bot's language to English, find the commands list, add Crownicles
+  to your Discord server: answers to frequently asked questions.
+---
+
 # Frequently asked questions
 
 ### How can I change the bot's language to english ?
