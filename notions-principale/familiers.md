@@ -1,3 +1,9 @@
+---
+description: >-
+  Obtenir, nourrir, surnommer et vendre un familier dans Crownicles, avec la
+  liste de tous les familiers par rareté et leurs pouvoirs en combat.
+---
+
 # Familiers
 
 Depuis la version [2.1.2](https://history.crownicles.com/crownicles-v2/2.1.2) de Crownicles, vous pouvez avoir un ou plusieurs **familiers**.

@@ -1,3 +1,9 @@
+---
+description: >-
+  Effrayé, affamé, gelé, endormi… La liste des altérations d'état de
+  Crownicles, leur temps d'attente et les moyens de se soigner plus vite.
+---
+
 # Altérations d'état
 
 L'altération d'état d'un joueur définit sa situation actuelle. Certains statuts empêchent le joueur d'effectuer certaines actions dans le jeu.

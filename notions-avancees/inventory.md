@@ -1,3 +1,9 @@
+---
+description: >-
+  Afficher, équiper et gérer les objets de votre inventaire dans Crownicles :
+  son organisation et les commandes pour interagir avec vos objets.
+---
+
 # Gestion de l'inventaire
 
 L'inventaire est l'endroit où sont placés les différents objets amassés par le joueur dans les rapports ou achetés dans le magasin contre de l'argent. Pour afficher le contenu de votre inventaire,  saisissez la commande `/inventaire`.

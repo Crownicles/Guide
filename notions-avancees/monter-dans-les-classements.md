@@ -1,3 +1,9 @@
+---
+description: >-
+  Consulter le classement des joueurs de Crownicles avec la commande
+  /classement score : ses options, ses pages et le classement sur une durée.
+---
+
 # Monter dans les classements
 
 ### La commande `/classement score`

@@ -1,3 +1,9 @@
+---
+description: >-
+  Les villes de Crownicles et leurs services, l'amélioration de votre maison,
+  le jardinage, la cuisine et les logis : tout pour bien s'installer.
+---
+
 # Villes et maisons
 
 ## **Les villes**

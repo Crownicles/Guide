@@ -1,3 +1,9 @@
+---
+description: >-
+  La liste des équipements de Crownicles : armes, armures, objets et potions,
+  avec leurs niveaux de rareté, leur puissance et comment les obtenir.
+---
+
 # Équipements
 
 ## Obtenir des équipements

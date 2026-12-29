@@ -1,3 +1,9 @@
+---
+description: >-
+  Le Kyutisme, la religion de l'univers de Crownicles : ses fidèles, le
+  Kyuran, la Genèse, la Trinité et l'histoire de l'Ordre des Trois.
+---
+
 # Grande Histoire du Kyutisme
 
 ### Le Kyutisme en général :

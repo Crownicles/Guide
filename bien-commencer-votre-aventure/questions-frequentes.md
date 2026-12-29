@@ -1,3 +1,9 @@
+---
+description: >-
+  Mettre Crownicles en français, trouver la liste des commandes, ajouter le
+  bot à votre serveur Discord : les réponses aux questions fréquentes.
+---
+
 # Questions et problèmes fréquents
 
 ### Comment passer le bot en français ?

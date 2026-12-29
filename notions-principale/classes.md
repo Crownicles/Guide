@@ -1,3 +1,9 @@
+---
+description: >-
+  Toutes les classes de Crownicles, disponibles dès le niveau 4 : les 5
+  paliers, leurs statistiques et des conseils pour choisir la vôtre.
+---
+
 # Classes
 
 &#x20;Depuis la  version [**2.1.0**](https://history.crownicles.com/crownicles-v2/2.1.0) de Crownicles vous avez la possibilité de choisir une classe pour votre personnage une fois que vous avez atteint le **niveau 4**. La classe par défaut pour l'ensemble des joueurs est **Recrue**.

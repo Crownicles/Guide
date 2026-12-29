@@ -1,3 +1,9 @@
+---
+description: >-
+  Écrire des évènements pour Crownicles : où proposer vos textes, comment
+  rejoindre les rédacteurs sur Discord et obtenir le rôle rédacteur.
+---
+
 # Rédaction des évènements
 
 La rédaction du bot peut se faire sur GitHub mais il est très fortement conseillé de rejoindre le serveur Discord du bot afin de pouvoir communiquer avec les autres créateurs et même de mieux comprendre le fonctionnement de l'outil.

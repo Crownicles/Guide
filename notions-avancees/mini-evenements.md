@@ -1,3 +1,9 @@
+---
+description: >-
+  La liste des mini-évènements du continent principal de Crownicles, leur
+  fréquence et leurs effets : marchand ambulant, loterie, sorcière, gobelets…
+---
+
 # Mini-évènements sur le continent principal
 
 Il existe actuellement plusieurs types de mini-évènement dans le bot. Voici quelques informations au sujet des mini-évènements qui vous permettront d'aborder cette fonctionnalité de manière plus stratégique.

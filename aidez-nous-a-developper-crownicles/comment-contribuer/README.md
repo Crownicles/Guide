@@ -1,3 +1,9 @@
+---
+description: >-
+  Développement, test du bot, rédaction ou traduction du guide : les
+  différentes façons de contribuer à Crownicles, jeu Discord open source.
+---
+
 # Comment contribuer ?
 
 Nous sommes en recherche permanente de personnes souhaitant s'investir pour nous aider à faire évoluer le bot et/ou son guide. Toutes les contributions sont les bienvenues !

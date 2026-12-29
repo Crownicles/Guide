@@ -1,3 +1,9 @@
+---
+description: >-
+  Missions de campagne, missions quotidiennes et secondaires, défi du roi,
+  quêtes : comment gagner de l'expérience et des gemmes dans Crownicles.
+---
+
 # Missions
 
 Les missions sont des objectifs à réaliser afin de gagner de l'expérience et des gemmes. Pour afficher vos missions en cours, saisissez la commande `/missions`.

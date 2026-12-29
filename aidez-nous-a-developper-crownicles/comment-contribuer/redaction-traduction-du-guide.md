@@ -1,3 +1,9 @@
+---
+description: >-
+  Rédiger ou traduire le guide de Crownicles sur GitBook : obtenir le rôle
+  Wiki, créer une change request et la soumettre à relecture.
+---
+
 # Rédaction / Traduction du guide
 
 Nous utilisons exclusivement [GitBook](https://app.gitbook.com/o/-MH1_FERaV0tsl55ERgC/s/-MH1fCvNZ7zikrWd7dJj-2584506019/) pour la rédaction du guide (les pull requests sur le dépôt github du guide ne seront pas prises en compte).

@@ -1,3 +1,10 @@
+---
+description: >-
+  La commande /rapport est au cœur de Crownicles : évènements,
+  mini-évènements, choix de destination et jetons, tout ce qu'un rapport peut
+  afficher.
+---
+
 # Rapports
 
 Les rapports représentent la base du jeu. Il s'agit d'une petite description de ce qu'il est advenu du personnage contrôlé par le joueur depuis sa dernière interaction. Pour demander un rapport, le joueur doit utiliser la commande `/rapport`.

@@ -1,3 +1,9 @@
+---
+description: >-
+  La carte du monde de Crownicles et la description de ses lieux, du Château
+  du Roi au Bois Hurlant. Affichez la vôtre avec la commande /carte.
+---
+
 # Carte et lieux
 
 La carte du monde de Crownicles permet aux joueurs de se repérer entre les différents lieux du jeu. Il est possible de l'afficher directement dans le jeu en saisissant la commande `/carte`. Vous obtiendrez également votre position ainsi qu'une description du lieu dans lequel vous vous rendez.

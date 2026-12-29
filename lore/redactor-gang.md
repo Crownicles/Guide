@@ -1,3 +1,9 @@
+---
+description: >-
+  Le Redactor Gang, l'équipe qui rédigeait, traduisait et ajoutait les
+  évènements du bot : son rôle et la liste de ses principaux fondateurs.
+---
+
 # Redactor Gang
 
 <figure><img src="../.gitbook/assets/https___files.gitbook.com_v0_b_gitbook-x-prod.appspot.com_o_spaces%2F-MH1fCvNZ7zikrWd7dJj-2584506019%2Fuploads%2Fgit-blob-a20e71843ffd8ecf55d797d231775b45cbfec57a%2F7016a65d2706baaf6876d5f4785792f6.webp" alt="Logo du rédactor gang"><figcaption></figcaption></figure>

@@ -1,3 +1,9 @@
+---
+description: >-
+  Les bénédictions de l'oracle dans Crownicles : comment la cagnotte les
+  déclenche et la liste des avantages accordés à tous les joueurs.
+---
+
 # Bénédictions
 
 Lorsque la cagnotte de l’oracle est remplie, une bénédiction se déclenche et accorde un avantage à tous les joueurs, qu’ils aient contribué ou non. La liste est la suivante :

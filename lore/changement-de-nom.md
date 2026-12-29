@@ -1,3 +1,9 @@
+---
+description: >-
+  De Draft87'bot à DraftBot, puis de DraftBot à Crownicles le 11 juin 2025 :
+  l'histoire des deux changements de nom du jeu.
+---
+
 # Changement de nom
 
 Au cours de son histoire, le jeu a changé 2 fois de nom :

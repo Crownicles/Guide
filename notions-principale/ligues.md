@@ -1,3 +1,9 @@
+---
+description: >-
+  Les ligues de Crownicles : la gloire à atteindre pour chaque palier, le
+  déroulement d'une saison et les récompenses des combats entre joueurs.
+---
+
 # Ligues
 
 Les ligues permettent d'établir un classement précis des combattants de la contrée : vous changez de ligue une fois un certain nombre de gloire atteint.&#x20;

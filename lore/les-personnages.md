@@ -1,3 +1,9 @@
+---
+description: >-
+  Le Duc Benatis, Xetrix et les autres : qui sont les personnages récurrents
+  que vous croiserez au fil des évènements de Crownicles.
+---
+
 # Les personnages récurrents
 
 Durant votre périple, vous rencontrerez certainement des personnages dont les noms sont souvent cités à travers les divers évènements auxquels vous ferez face et dont voici la liste :

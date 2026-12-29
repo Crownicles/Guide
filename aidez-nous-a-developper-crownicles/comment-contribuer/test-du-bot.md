@@ -1,3 +1,9 @@
+---
+description: >-
+  Devenir testeur de Crownicles : en quoi consiste le rôle, comment signaler
+  les bugs et où poser votre candidature pour aider le jeu.
+---
+
 # Test du bot
 
 Pour que l'expérience de jeu reste de bonne qualité, il est primordial que de nombreux testeurs vérifient et remontent les bugs et problèmes que peuvent rencontrer les joueurs au cours de l'aventure. Le rôle de testeur n'est pas à prendre à la légère :

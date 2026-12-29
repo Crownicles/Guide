@@ -1,3 +1,9 @@
+---
+description: >-
+  Où lire les nouveautés et l'historique des mises à jour de Crownicles,
+  l'ancien DraftBot : serveur Discord, GitHub et site dédié.
+---
+
 # Historique des mises à jour
 
 Les descriptifs détaillés des mises à jour du bot peuvent être lus à différents endroits.

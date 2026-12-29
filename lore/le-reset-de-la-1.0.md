@@ -1,3 +1,9 @@
+---
+description: >-
+  Le reset de la version 1.0, le 24 avril 2019 : commandes ajoutées et
+  supprimées, nouveau profil, badges et progression des joueurs remise à zéro.
+---
+
 # Le reset de la 1.0
 
 Le 24 avril 2019, le bot est passé en version 1.0.0 suite à une grosse mise a jour. Elle est plus couramment appelée « le reset ». Ce fameux reset amena son lot de nouveautés et de corrections de bugs en procédant à une réécriture quasiment complète du bot.

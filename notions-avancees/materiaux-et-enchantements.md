@@ -1,3 +1,9 @@
+---
+description: >-
+  Les 90 matériaux de Crownicles, leurs types, leurs raretés et où les
+  trouver, puis les enchantements pour améliorer vos équipements.
+---
+
 # Matériaux et enchantements
 
 ## :bricks: Les matériaux
